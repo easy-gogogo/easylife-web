@@ -39,3 +39,5 @@
   --font-body: 'Be Vietnam Pro', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif;
 }
 :lang(zh) h1, :lang(zh) h2, :lang(zh) h3, :lang(zh) .zero, :lang(zh) .pv-head { font-weight: 800; letter-spacing: .02em; }
+/* Russisch: Й/Ё haben Zeichen über der Versalhöhe – etwas mehr Zeilenabstand bei Überschriften */
+:lang(ru) h1, :lang(ru) h2, :lang(ru) h3 { line-height: 1.14; }

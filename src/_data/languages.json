@@ -53,5 +53,14 @@
     "live": true,
     "locale": "zh_CN",
     "hreflang": "zh-Hans"
+  },
+  {
+    "code": "ru",
+    "name": "Русский",
+    "short": "RU",
+    "domain": "easylifevietnam.com",
+    "pathPrefix": "/ru",
+    "live": true,
+    "locale": "ru_RU"
   }
 ]
