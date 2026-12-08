@@ -1,0 +1,67 @@
+# Events (Französisch)
+labels:
+  upcoming: Bientôt chez EasyLife
+  more: Détails & inscription
+  when: Date
+  price: Prix
+  rsvp: Inscription
+  where: Lieu
+  who: Pour qui
+  program: Programme
+  book: Réserver sur WhatsApp
+  askPrice: Nous demander
+events:
+  christmas-2026:
+    meta:
+      title: "Dîner de Noël à Hội An 2026 – Buffet festif | EasyLife"
+      description: "Buffet du réveillon à Hội An le 24 décembre 2026 : canard rôti, crevettes, nems, plats vegan, desserts – 480 000 VND avec 1 boisson. Tous sont bienvenus !"
+    name: Dîner de Noël
+    eyebrow: "Réveillon · 24 décembre 2026"
+    title: Fêter Noël ensemble
+    lead: "Personne ne devrait passer Noël seul. Rejoignez notre dîner de Noël annuel – un immense buffet festif, de la musique et de nouveaux amis venus du monde entier. Les personnes extérieures sont aussi les bienvenues !"
+    short: "Notre buffet de Noël annuel le 24 décembre – 480 000 VND avec 1 boisson. Tout le monde est bienvenu !"
+    alt: "Buffet du dîner de Noël avec des invités chez EasyLife Hoi An"
+    highlights:
+      - { title: "Un immense buffet festif", text: "Il y en a pour tous les goûts – du canard rôti et des crevettes fraîches aux plats vegan et aux desserts." }
+      - { title: "Tout le monde est bienvenu", text: "Que vous logiez chez nous ou ailleurs – venez rencontrer du monde et faire la fête avec nous." }
+      - { title: "Il suffit de profiter", text: "Nous sommes là toute la journée pour jouer, chanter et cuisiner. Pas besoin d'aider – venez simplement, détendez-vous et profitez !" }
+    menuTitle: Au buffet
+    menu:
+      - Canard rôti
+      - "Vegan 'Fake Camel' (« faux chameau » vegan)"
+      - Purée de pommes de terre
+      - Chou à l'ancienne
+      - Crevettes fraîches
+      - Nems & wontons frits
+      - Sauce crémeuse aux champignons
+      - Salades fraîches & riz
+      - Assortiment de pains
+      - Desserts de fête
+    info:
+      - { label: Date, value: "Jeudi 24 décembre 2026" }
+      - { label: Prix, value: "480 000 VND par personne · 1 boisson incluse" }
+      - { label: Inscription, value: "Merci de nous prévenir au moins 1 jour à l'avance" }
+      - { label: Lieu, value: "Nalani Hostel & Homestay, 04 Trương Bút, Cẩm An" }
+    galleryAlts:
+      - "Menu du réveillon de Noël 2026"
+    wa: "une place au dîner de Noël du 24 décembre"
+  nye-2026:
+    meta:
+      title: "Réveillon du Nouvel An à Hội An 2026 – Karaoké | EasyLife"
+      description: "Fêtez le Nouvel An à Hội An avec nous : dîner ensemble, karaoké puis compte à rebours dans la vieille ville le 31 décembre 2026. Tout le monde est bienvenu !"
+    name: Réveillon du Nouvel An
+    eyebrow: "31 décembre 2026"
+    title: Le Nouvel An ensemble
+    lead: "Dites au revoir à 2026 avec nous : on dîne ensemble, on chante au karaoké puis on part dans la vieille ville pour le compte à rebours jusqu'en 2027. Tout le monde est bienvenu !"
+    short: "Dîner ensemble, karaoké et compte à rebours dans la vieille ville le 31 décembre."
+    alt: "Feux d'artifice au-dessus des toits de la vieille ville de Hoi An le soir du Nouvel An"
+    highlights:
+      - { title: "Dîner ensemble", text: "On commence la soirée autour de la table, avec de bons plats et de la bonne compagnie." }
+      - { title: "Soirée karaoké", text: "Prenez le micro – c'est comme ça qu'on fait la fête au Vietnam." }
+      - { title: "Compte à rebours dans la vieille ville", text: "Ensuite, on part ensemble dans la vieille ville de Hội An pour accueillir 2027." }
+    info:
+      - { label: Date, value: "Jeudi 31 décembre 2026" }
+      - { label: Programme, value: "Dîner · karaoké · compte à rebours dans la vieille ville" }
+      - { label: Inscription, value: "Merci de nous prévenir à l'avance" }
+      - { label: Lieu, value: "Départ au Nalani Hostel & Homestay, 04 Trương Bút, Cẩm An" }
+    wa: "la soirée du Nouvel An du 31 décembre"

@@ -56,6 +56,8 @@ export function routes() {
   const r = JSON.parse(JSON.stringify(urls));
   delete r._hinweis;
   for (const p of rentals) if (!p.hidden) r[p.key] = p.slug;
+  const events = fs.existsSync(path.join(ROOT, "_data/events.json")) ? readJSON("_data/events.json") : [];
+  for (const e of events) if (!e.hidden) r[e.key] = e.slug;
   for (const a of articles()) {
     const base = urls.tips?.[a.lang];
     if (!base) continue;

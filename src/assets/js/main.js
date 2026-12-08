@@ -39,3 +39,9 @@ document.querySelectorAll(".share-btn").forEach((b) => {
     toast.classList.add("show"); clearTimeout(toast._t); toast._t = setTimeout(() => toast.classList.remove("show"), 2200);
   });
 });
+
+// Events automatisch ausblenden, sobald ihr Tag vorbei ist ("until", Vietnam-Zeit) – auch ohne neuen Build
+document.querySelectorAll("[data-until]").forEach((el) => {
+  if (Date.now() >= new Date(el.dataset.until + "T00:00:00+07:00").getTime()) el.remove();
+});
+document.querySelectorAll("[data-events]").forEach((s) => { if (!s.querySelector("[data-until]")) s.remove(); });

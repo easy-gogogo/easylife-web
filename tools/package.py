@@ -13,7 +13,7 @@ README_UP = """EasyLife Websites – so lädst du hoch
 Jeder Ordner hier = eine Domain. Lade den INHALT des Ordners in das Hauptverzeichnis der Domain hoch
 (per FTP, z. B. FileZilla, oder im Dateimanager deines Hosters):
 
-  easylifevietnam.com\\   ->  easylifevietnam.com   (Englisch + /vi/ /ko/ /fr/ /zh/)
+  easylifevietnam.com\\   ->  easylifevietnam.com   (Englisch + /vi/ /ko/ /fr/ /zh/ /ru/)
   einfachasien.com\\      ->  einfachasien.com      (Deutsch)
   hostelhoian.com\\       ->  hostelhoian.com       (nur Weiterleitung auf die neue Hostel-Seite)
 

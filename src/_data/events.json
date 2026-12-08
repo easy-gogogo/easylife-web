@@ -1,0 +1,42 @@
+[
+  {
+    "_hinweis": "Ein Eintrag = ein Event mit eigener Seite. 'until' = ab diesem Tag (Vietnam-Zeit) verschwindet das Event von der Startseite. Texte: texts/<sprache>/events.yml unter <key>.",
+    "key": "christmas-2026",
+    "date": "2026-12-24",
+    "until": "2026-12-25",
+    "place": "hostel",
+    "price": 480000,
+    "slug": {
+      "en": "/events/christmas-dinner-hoi-an/",
+      "de": "/events/weihnachtsessen-hoi-an/",
+      "vi": "/events/christmas-dinner-hoi-an/",
+      "ko": "/events/christmas-dinner-hoi-an/",
+      "fr": "/events/christmas-dinner-hoi-an/",
+      "zh": "/events/christmas-dinner-hoi-an/",
+      "ru": "/events/christmas-dinner-hoi-an/"
+    },
+    "image": "/images/events/christmas-dinner-2026.jpg",
+    "width": 1312,
+    "height": 816,
+    "gallery": ["/images/events/christmas-menu-2026.jpg"]
+  },
+  {
+    "key": "nye-2026",
+    "date": "2026-12-31",
+    "until": "2027-01-01",
+    "place": "hostel",
+    "slug": {
+      "en": "/events/new-year-eve-hoi-an/",
+      "de": "/events/silvester-hoi-an/",
+      "vi": "/events/new-year-eve-hoi-an/",
+      "ko": "/events/new-year-eve-hoi-an/",
+      "fr": "/events/new-year-eve-hoi-an/",
+      "zh": "/events/new-year-eve-hoi-an/",
+      "ru": "/events/new-year-eve-hoi-an/"
+    },
+    "image": "/images/events/new-year-eve-2026.jpg",
+    "width": 1600,
+    "height": 961,
+    "gallery": []
+  }
+]

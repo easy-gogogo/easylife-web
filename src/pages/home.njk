@@ -51,6 +51,22 @@ ogImage: /images/hostel/nalani-hostel-terrace-hero.jpg
   </div>
 </section>
 
+{% set evs = events | upcoming %}{% if evs.length %}{% set et = "events" | cx %}
+<section class="section events-home" id="events" data-events>
+  <div class="wrap">
+    <div class="cat-head"><h2>{{ et.labels.upcoming }}</h2></div>
+    <div class="event-grid">
+      {% for e in evs %}{% set p = et.events[e.key] %}
+      <a class="event-card" href="{{ e.key | link }}" data-until="{{ e.until }}">
+        <span class="event-img"><img src="{{ e.image }}" alt="{{ p.alt }}" loading="lazy" width="{{ e.width }}" height="{{ e.height }}"></span>
+        <span class="event-body"><span class="eyebrow">{{ p.eyebrow }}</span><b class="event-title">{{ p.name }}</b><span class="event-short">{{ p.short }}</span><span class="event-more">{{ et.labels.more }} {{ icon("arrow", 16) }}</span></span>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
 <section class="section cream" id="stay">
   <div class="wrap">
     <div class="cat-head"><span class="idx">01</span><h2>{{ c.stay.title }}</h2><p>{{ c.stay.intro }}</p></div>

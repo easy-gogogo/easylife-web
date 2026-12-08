@@ -30,6 +30,14 @@ export default function (eleventyConfig) {
   eleventyConfig.addWatchTarget("src/assets/");
   eleventyConfig.addWatchTarget("src/_lib/");
 
+  // Bilder als WebP ausliefern (kleiner = schneller): <img src="/images/x.jpg"> -> x.webp, wenn src/images/x.webp existiert.
+  // Die JPG/PNG bleiben für Vorschaubilder (og:image) und Schema erhalten.
+  eleventyConfig.addTransform("webp", function (content) {
+    if (!(this.page.outputPath || "").endsWith(".html")) return content;
+    return content.replace(/(<img\b[^>]*?\ssrc=")(\/images\/[^"]+)\.(jpe?g|png)"/gi, (m, pre, base, ext) =>
+      fs.existsSync(`src${base}.webp`) ? `${pre}${base}.webp"` : m);
+  });
+
   const lang = (ctx) => ctx.lang || "en";
 
   // Brotkrumen als schema.org-Liste
@@ -82,6 +90,8 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("pluck", (arr, k) => (arr || []).map((x) => x[k]));
   eleventyConfig.addFilter("find", (arr, key, val) => (arr || []).find((x) => x[key] === val));
   eleventyConfig.addFilter("where", (arr, key, val) => (arr || []).filter((x) => x[key] === val));
+  // Events, die noch nicht vorbei sind ("until" = erster Tag, an dem sie verschwinden; Vietnam-Zeit)
+  eleventyConfig.addFilter("upcoming", (evs) => (evs || []).filter((e) => !e.hidden && new Date(e.until + "T00:00:00+07:00") > new Date()));
   eleventyConfig.addFilter("isoDate", (d) => (d ? new Date(d).toISOString().slice(0, 10) : ""));
 
   return {

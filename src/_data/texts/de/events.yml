@@ -1,0 +1,67 @@
+# Events (Deutsch)
+labels:
+  upcoming: Demnächst bei EasyLife
+  more: Details & Anmeldung
+  when: Datum
+  price: Preis
+  rsvp: Anmeldung
+  where: Ort
+  who: Wer
+  program: Programm
+  book: Per WhatsApp anmelden
+  askPrice: Frag uns
+events:
+  christmas-2026:
+    meta:
+      title: "Weihnachtsessen in Hội An 2026 – Festliches Buffet | EasyLife"
+      description: "Heiligabend-Buffet in Hội An am 24. Dezember 2026: Ente, Garnelen, Frühlingsrollen, vegane Gerichte und Desserts – 480K VND inkl. 1 Getränk. Alle sind willkommen!"
+    name: Weihnachtsessen
+    eyebrow: "Heiligabend · 24. Dezember 2026"
+    title: Weihnachten gemeinsam feiern
+    lead: "An Weihnachten muss niemand allein sein. Komm zu unserem jährlichen Weihnachtsessen – ein großes festliches Buffet, Musik und neue Freunde aus aller Welt. Auch Gäste von außerhalb sind herzlich willkommen!"
+    short: "Unser jährliches Weihnachtsbuffet am 24. Dezember – 480K VND inkl. 1 Getränk. Alle sind willkommen!"
+    alt: "Weihnachtsbuffet mit Gästen bei EasyLife Hoi An"
+    highlights:
+      - { title: "Großes Festbuffet", text: "Für jeden Geschmack etwas – von Ente und frischen Garnelen bis zu veganen Gerichten und Desserts." }
+      - { title: "Alle sind willkommen", text: "Ob du bei uns wohnst oder woanders – lern neue Leute kennen und feier mit uns." }
+      - { title: "Einfach genießen", text: "Wir sind den ganzen Tag da, spielen, singen und kochen. Du musst nicht helfen – komm einfach, entspann dich und genieß!" }
+    menuTitle: Auf dem Buffet
+    menu:
+      - Gebratene Ente
+      - "Vegan 'Fake Camel'"
+      - Kartoffelpüree
+      - Traditionelles Kraut
+      - Frische Garnelen
+      - Frittierte Frühlingsrollen & Wan-Tans
+      - Cremige Pilzsoße
+      - Frische Salate & Reis
+      - Verschiedene Brote
+      - Festliche Desserts
+    info:
+      - { label: Datum, value: "Donnerstag, 24. Dezember 2026" }
+      - { label: Preis, value: "480.000 VND pro Person · 1 Getränk inklusive" }
+      - { label: Anmeldung, value: "Bitte mindestens 1 Tag vorher Bescheid geben" }
+      - { label: Ort, value: "Nalani Hostel & Homestay, 04 Trương Bút, Cẩm An" }
+    galleryAlts:
+      - "Menü für Heiligabend 2026"
+    wa: "einen Platz beim Weihnachtsessen am 24. Dezember"
+  nye-2026:
+    meta:
+      title: "Silvester in Hội An 2026 – Essen, Karaoke & Countdown | EasyLife"
+      description: "Feier Silvester in Hội An mit uns: gemeinsames Essen, Karaoke und dann der Countdown in der Altstadt am 31. Dezember 2026. Alle sind willkommen!"
+    name: Silvester
+    eyebrow: "31. Dezember 2026"
+    title: Silvester gemeinsam feiern
+    lead: "Verabschiede 2026 mit uns: Wir essen zusammen, singen Karaoke und gehen dann gemeinsam in die Altstadt zum Countdown ins Jahr 2027. Alle sind willkommen!"
+    short: "Gemeinsames Essen, Karaoke und Countdown in der Altstadt am 31. Dezember."
+    alt: "Feuerwerk über den Dächern der Altstadt von Hoi An an Silvester"
+    highlights:
+      - { title: "Gemeinsames Essen", text: "Wir starten den Abend zusammen am Tisch – mit gutem Essen und guter Gesellschaft." }
+      - { title: "Karaoke-Abend", text: "Schnapp dir das Mikro – so feiert man in Vietnam." }
+      - { title: "Countdown in der Altstadt", text: "Danach geht's gemeinsam in die Altstadt von Hội An, um 2027 zu begrüßen." }
+    info:
+      - { label: Datum, value: "Donnerstag, 31. Dezember 2026" }
+      - { label: Programm, value: "Essen · Karaoke · Countdown in der Altstadt" }
+      - { label: Anmeldung, value: "Bitte vorher Bescheid geben" }
+      - { label: Ort, value: "Start im Nalani Hostel & Homestay, 04 Trương Bút, Cẩm An" }
+    wa: "die Silvesterfeier am 31. Dezember"

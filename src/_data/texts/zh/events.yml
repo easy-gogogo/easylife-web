@@ -1,0 +1,67 @@
+# Events (Chinesisch, vereinfacht)
+labels:
+  upcoming: EasyLife 近期活动
+  more: 详情与报名
+  when: 日期
+  price: 价格
+  rsvp: 报名
+  where: 地点
+  who: 参加对象
+  program: 活动安排
+  book: 通过 WhatsApp 预约
+  askPrice: 咨询我们
+events:
+  christmas-2026:
+    meta:
+      title: "2026 会安圣诞晚餐 – 节日自助餐 | EasyLife"
+      description: "2026年12月24日会安平安夜自助餐：烤鸭、鲜虾、炸春卷、纯素菜肴和甜点 – 每人 480K 越南盾，含 1 杯饮品。欢迎所有人参加！"
+    name: 圣诞晚餐
+    eyebrow: "平安夜 · 2026年12月24日"
+    title: 一起过圣诞
+    lead: "圣诞节谁都不必独自度过。快来参加我们一年一度的圣诞晚餐吧 – 丰盛的节日自助餐、音乐，还有来自世界各地的新朋友。也非常欢迎外部客人！"
+    short: "12月24日一年一度的圣诞自助餐 – 480K 越南盾，含 1 杯饮品。欢迎所有人！"
+    alt: "EasyLife 会安的圣诞晚餐自助餐与客人"
+    highlights:
+      - { title: "丰盛的节日自助餐", text: "从烤鸭、鲜虾到纯素菜肴和甜点，满足各种口味。" }
+      - { title: "欢迎所有人", text: "无论您住在我们这里还是别处，都可以来认识新朋友，一起庆祝。" }
+      - { title: "尽情放松", text: "我们一整天都在一起玩、唱歌、做饭。您不用帮忙 – 只管来，放松享受就好！" }
+    menuTitle: 自助餐菜单
+    menu:
+      - 烤鸭
+      - "Vegan 'Fake Camel'（纯素“假骆驼”）"
+      - 土豆泥
+      - 传统卷心菜
+      - 鲜虾
+      - 炸春卷和馄饨
+      - 浓郁蘑菇奶油酱
+      - 新鲜沙拉和米饭
+      - 各式面包
+      - 节日甜点
+    info:
+      - { label: 日期, value: "2026年12月24日（星期四）" }
+      - { label: 价格, value: "每人 480,000 越南盾 · 含 1 杯饮品" }
+      - { label: 报名, value: "请至少提前 1 天告知我们" }
+      - { label: 地点, value: "Nalani Hostel & Homestay, 04 Trương Bút, Cẩm An" }
+    galleryAlts:
+      - "2026 平安夜菜单"
+    wa: "12月24日圣诞晚餐的座位"
+  nye-2026:
+    meta:
+      title: "2026 会安跨年夜 – 晚餐、卡拉OK与倒计时 | EasyLife"
+      description: "和我们一起在会安跨年：2026年12月31日一起吃晚餐、唱卡拉OK，然后去古镇倒计时。欢迎所有人参加！"
+    name: 跨年夜
+    eyebrow: "2026年12月31日"
+    title: 一起跨年
+    lead: "和我们一起告别 2026：一起吃饭、唱卡拉OK，然后前往古镇倒计时迎接 2027。欢迎所有人参加！"
+    short: "12月31日一起吃晚餐、唱卡拉OK，并在古镇倒计时。"
+    alt: "跨年夜会安古镇屋顶上空的烟花"
+    highlights:
+      - { title: "一起吃晚餐", text: "我们围坐一桌，以美食和好友开启这个夜晚。" }
+      - { title: "卡拉OK之夜", text: "拿起麦克风吧 – 这就是越南人的派对方式。" }
+      - { title: "古镇倒计时", text: "之后我们一起前往会安古镇，迎接 2027 年。" }
+    info:
+      - { label: 日期, value: "2026年12月31日（星期四）" }
+      - { label: 活动安排, value: "晚餐 · 卡拉OK · 古镇倒计时" }
+      - { label: 报名, value: "请提前告知我们" }
+      - { label: 地点, value: "在 Nalani Hostel & Homestay 集合出发，04 Trương Bút, Cẩm An" }
+    wa: "12月31日的跨年派对"

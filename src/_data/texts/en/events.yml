@@ -1,0 +1,67 @@
+# Events (Englisch). Ein Block pro Event (Schlüssel wie in events.json)
+labels:
+  upcoming: Coming up at EasyLife
+  more: Details & RSVP
+  when: Date
+  price: Price
+  rsvp: RSVP
+  where: Where
+  who: Who
+  program: Programme
+  book: Reserve on WhatsApp
+  askPrice: Ask us
+events:
+  christmas-2026:
+    meta:
+      title: "Christmas Dinner in Hội An 2026 – Festive Buffet | EasyLife"
+      description: "Christmas Eve buffet in Hội An on 24 December 2026: roast duck, shrimps, spring rolls, vegan options and desserts – 480K VND incl. 1 drink. Everyone is welcome!"
+    name: Christmas Dinner
+    eyebrow: "Christmas Eve · 24 December 2026"
+    title: Christmas dinner together
+    lead: "Nobody needs to be alone at Christmas. Join our yearly Christmas dinner – a huge festive buffet, music and new friends from all over the world. Guests from outside are very welcome!"
+    short: "Our yearly festive buffet on 24 December – 480K VND incl. 1 drink. Everyone is welcome!"
+    alt: "Christmas dinner buffet with guests at EasyLife Hoi An"
+    highlights:
+      - { title: "A huge festive buffet", text: "Something for every taste – from roast duck and fresh shrimps to vegan dishes and desserts." }
+      - { title: "Everyone is welcome", text: "Staying with us or somewhere else – meet new people and celebrate together." }
+      - { title: "Just relax", text: "We're here all day to play, sing and cook. You don't need to help – just come, relax and enjoy!" }
+    menuTitle: On the buffet
+    menu:
+      - Roasted duck
+      - "Vegan 'Fake Camel'"
+      - Mashed potatoes
+      - Traditional cabbage
+      - Fresh shrimps
+      - Fried spring rolls & wontons
+      - Rich mushroom cream sauce
+      - Fresh salads & rice
+      - Assorted breads
+      - Festive desserts
+    info:
+      - { label: Date, value: "Thursday, 24 December 2026" }
+      - { label: Price, value: "480,000 VND per person · 1 drink included" }
+      - { label: RSVP, value: "Please let us know at least 1 day in advance" }
+      - { label: Where, value: "Nalani Hostel & Homestay, 04 Trương Bút, Cẩm An" }
+    galleryAlts:
+      - "Christmas Eve menu 2026"
+    wa: "a place at the Christmas dinner on 24 December"
+  nye-2026:
+    meta:
+      title: "New Year's Eve in Hội An 2026 – Dinner, Karaoke & Countdown | EasyLife"
+      description: "Celebrate New Year's Eve in Hội An with us: dinner together, karaoke and then the countdown in the old town on 31 December 2026. Everyone is welcome!"
+    name: New Year's Eve
+    eyebrow: "31 December 2026"
+    title: New Year's Eve together
+    lead: "Say goodbye to 2026 with us: we eat together, sing karaoke and then head into the old town for the countdown to 2027. Everyone is welcome!"
+    short: "Dinner together, karaoke and the countdown in the old town on 31 December."
+    alt: "Fireworks over the rooftops of Hoi An old town on New Year's Eve"
+    highlights:
+      - { title: "Dinner together", text: "We start the evening around the table with good food and good company." }
+      - { title: "Karaoke night", text: "Grab the microphone – the Vietnamese way to party." }
+      - { title: "Countdown in the old town", text: "Then we head into Hội An's old town together to welcome 2027." }
+    info:
+      - { label: Date, value: "Thursday, 31 December 2026" }
+      - { label: Programme, value: "Dinner · karaoke · countdown in the old town" }
+      - { label: RSVP, value: "Please let us know in advance" }
+      - { label: Where, value: "We start at Nalani Hostel & Homestay, 04 Trương Bút, Cẩm An" }
+    wa: "the New Year's Eve party on 31 December"

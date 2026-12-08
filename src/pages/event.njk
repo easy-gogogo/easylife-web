@@ -1,0 +1,58 @@
+---
+pagination: { data: eventPages, size: 1, alias: R }
+contentFile: events
+---
+{% from "partials/icons.njk" import icon %}
+{% set et = "events" | cx %}{% set u = "ui" | cx %}
+{% set ev = events | find("key", R.key) %}
+{% set p = et.events[R.key] %}
+{% set pl = site.places[ev.place] %}
+{% set hero = { eyebrow: p.eyebrow, title: p.title, lead: p.lead, image: ev.image, alt: p.alt, wide: true, w: ev.width, h: ev.height,
+  cta: '<a class="btn btn-wa" href="' + ((u.cta.waHello + " " + p.wa) | wa) + '" target="_blank" rel="noopener">' + et.labels.book + '</a>' } %}
+{% set crumbs = [[R.key, p.name]] %}
+{% include "partials/page-hero.njk" %}
+<script type="application/ld+json">{{ {
+  "@context": "https://schema.org", "@type": "Event", "name": p.title, "description": description,
+  "startDate": ev.date, "endDate": ev.date, "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "image": ["https://easylifevietnam.com" + ev.image],
+  "location": { "@type": "Place", "name": pl.name, "address": { "@type": "PostalAddress", "streetAddress": pl.street, "addressLocality": pl.city, "addressRegion": pl.region, "postalCode": pl.postal, "addressCountry": "VN" } },
+  "organizer": { "@id": "https://easylifevietnam.com/#org" },
+  "offers": { "@type": "Offer", "price": ev.price or 0, "priceCurrency": "VND", "url": R.key | abs(lang), "availability": "https://schema.org/InStock" } if ev.price else undefined
+} | json | safe }}</script>
+
+<section class="section cream">
+  <div class="wrap">
+    <div class="rental-grid">
+      <div>
+        <div class="highlights">
+          {% for h in p.highlights %}<div class="hl"><h3>{{ h.title }}</h3><p>{{ h.text }}</p></div>{% endfor %}
+        </div>
+        {% if p.menu %}
+        <div class="includes">
+          <h2 class="f-h dark">{{ p.menuTitle }}</h2>
+          <ul class="check-list">{% for it in p.menu %}<li>{{ it }}</li>{% endfor %}</ul>
+        </div>
+        {% endif %}
+      </div>
+      <aside class="info-box">
+        {% if ev.price %}<p class="event-price"><b>{{ ev.price | vndShort }}</b> VND</p>{% endif %}
+        <dl class="info-list">{% for i in p.info %}<dt>{{ i.label }}</dt><dd>{{ i.value }}</dd>{% endfor %}</dl>
+        <a class="book-btn full" href="{{ (u.cta.waHello + ' ' + p.wa) | wa }}" target="_blank" rel="noopener">{{ icon("whatsapp", 18) }} {{ et.labels.book }}</a>
+        {% if pl.maps %}<a class="more-btn full" href="{{ pl.maps }}" target="_blank" rel="noopener">{{ icon("pin", 16) }} {{ pl.name }}</a>{% endif %}
+        {% set shareTarget = R.key | link %}{% set shareTitle = p.title %}{% set shareClass = "share-wide" %}{% include "partials/share-btn.njk" %}
+      </aside>
+    </div>
+  </div>
+</section>
+
+{% set g = ev.gallery | zipGallery(p.galleryAlts) %}
+{% if g.length %}
+<section class="section">
+  <div class="wrap narrow">
+    {% for im in g %}<figure class="event-figure"><img src="{{ im.src }}" alt="{{ im.alt }}" loading="lazy"></figure>{% endfor %}
+  </div>
+</section>
+{% endif %}
+
+{% include "partials/upsell.njk" %}

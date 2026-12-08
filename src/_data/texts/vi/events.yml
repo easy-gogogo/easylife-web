@@ -1,0 +1,67 @@
+# Events (Vietnamesisch)
+labels:
+  upcoming: Sắp diễn ra tại EasyLife
+  more: Chi tiết & đăng ký
+  when: Ngày
+  price: Giá
+  rsvp: Đăng ký
+  where: Địa điểm
+  who: Ai tham gia
+  program: Chương trình
+  book: Đặt chỗ qua WhatsApp
+  askPrice: Hỏi chúng mình
+events:
+  christmas-2026:
+    meta:
+      title: "Tiệc Giáng sinh tại Hội An 2026 – Buffet đêm Noel | EasyLife"
+      description: "Buffet đêm Giáng sinh 24/12/2026 tại Hội An: vịt quay, tôm, chả giò, món chay và tráng miệng – 480.000đ kèm 1 đồ uống. Mọi người đều được chào đón!"
+    name: Tiệc Giáng sinh
+    eyebrow: "Đêm Giáng sinh · 24 tháng 12, 2026"
+    title: Cùng nhau đón Giáng sinh
+    lead: "Giáng sinh thì không ai phải đón một mình cả. Hãy đến với bữa tiệc Giáng sinh thường niên của chúng mình – buffet thật hoành tráng, âm nhạc và những người bạn mới từ khắp nơi trên thế giới. Khách bên ngoài cũng rất được chào đón!"
+    short: "Buffet Giáng sinh thường niên tối 24/12 – 480.000đ kèm 1 đồ uống. Ai cũng được chào đón!"
+    alt: "Buffet tiệc Giáng sinh cùng khách tại EasyLife Hội An"
+    highlights:
+      - { title: "Buffet lễ hội thật lớn", text: "Món nào cũng có – từ vịt quay, tôm tươi đến các món chay và tráng miệng." }
+      - { title: "Ai cũng được chào đón", text: "Dù bạn ở chỗ chúng mình hay ở nơi khác – cứ đến làm quen bạn mới và cùng nhau ăn mừng." }
+      - { title: "Cứ thư giãn thôi", text: "Chúng mình ở đây cả ngày để chơi, hát và nấu nướng. Bạn không cần phụ gì đâu – cứ đến, thư giãn và tận hưởng nhé!" }
+    menuTitle: Có gì trên bàn buffet
+    menu:
+      - Vịt quay
+      - "Vegan 'Fake Camel' (món chay vui nhộn)"
+      - Khoai tây nghiền
+      - Bắp cải kiểu truyền thống
+      - Tôm tươi
+      - Chả giò & hoành thánh chiên
+      - Sốt kem nấm đậm đà
+      - Salad tươi & cơm
+      - Các loại bánh mì
+      - Tráng miệng ngày lễ
+    info:
+      - { label: Ngày, value: "Thứ Năm, 24/12/2026" }
+      - { label: Giá, value: "480.000đ/người · đã gồm 1 đồ uống" }
+      - { label: Đăng ký, value: "Vui lòng báo trước ít nhất 1 ngày" }
+      - { label: Địa điểm, value: "Nalani Hostel & Homestay, 04 Trương Bút, Cẩm An" }
+    galleryAlts:
+      - "Thực đơn đêm Giáng sinh 2026"
+    wa: "chỗ tham gia tiệc Giáng sinh tối 24/12"
+  nye-2026:
+    meta:
+      title: "Đón Giao thừa tại Hội An 2026 – Ăn tối, karaoke | EasyLife"
+      description: "Đón Giao thừa ở Hội An cùng chúng mình: ăn tối chung, hát karaoke rồi cùng đếm ngược ở phố cổ tối 31/12/2026. Ai cũng được chào đón!"
+    name: Tiệc Giao thừa
+    eyebrow: "31 tháng 12, 2026"
+    title: Cùng nhau đón năm mới
+    lead: "Cùng chúng mình tạm biệt năm 2026: ăn tối chung, hát karaoke rồi cùng ra phố cổ đếm ngược chào năm 2027. Ai cũng được chào đón!"
+    short: "Ăn tối chung, hát karaoke và đếm ngược ở phố cổ tối 31/12."
+    alt: "Pháo hoa trên những mái nhà phố cổ Hội An đêm Giao thừa"
+    highlights:
+      - { title: "Ăn tối cùng nhau", text: "Mở đầu buổi tối quanh bàn ăn với đồ ăn ngon và những người bạn vui vẻ." }
+      - { title: "Đêm karaoke", text: "Cầm mic lên nào – quẩy đúng kiểu Việt Nam!" }
+      - { title: "Đếm ngược ở phố cổ", text: "Sau đó cả nhóm cùng ra phố cổ Hội An để chào đón năm 2027." }
+    info:
+      - { label: Ngày, value: "Thứ Năm, 31/12/2026" }
+      - { label: Chương trình, value: "Ăn tối · karaoke · đếm ngược ở phố cổ" }
+      - { label: Đăng ký, value: "Vui lòng báo trước" }
+      - { label: Địa điểm, value: "Tập trung tại Nalani Hostel & Homestay, 04 Trương Bút, Cẩm An" }
+    wa: "tiệc Giao thừa tối 31/12"

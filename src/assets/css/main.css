@@ -425,3 +425,23 @@ details.more[open] summary::before{content:"–"}
   .bus-table th:nth-child(2){border-radius:10px 0 0 10px}
   .bus-box{padding:14px}
 }
+
+/* Events (Weihnachten, Silvester …) – Startseite + Eventseite */
+.events-home{padding-top:40px;padding-bottom:40px}
+.event-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:20px}
+.event-card{display:flex;flex-direction:column;background:var(--white);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);text-decoration:none;color:var(--ink);transition:transform .2s}
+.event-card:hover{transform:translateY(-3px)}
+.event-img img{display:block;width:100%;height:auto}
+.event-body{display:grid;gap:6px;padding:18px 20px 20px}
+.event-body .eyebrow{margin:0}
+.event-title{font-family:var(--font-display);font-weight:400;font-size:28px;text-transform:uppercase;line-height:1.1;color:var(--teal-deep)}
+.event-short{color:var(--soft)}
+.event-more{display:inline-flex;align-items:center;gap:6px;font-weight:700;color:var(--teal-deep);margin-top:4px}
+.event-price{margin:0 0 10px;font-size:15px}.event-price b{font-family:var(--font-display);font-weight:400;font-size:40px;color:var(--teal-deep)}
+.info-box .more-btn.full{display:flex;justify-content:center;margin-top:10px;width:100%}
+.event-figure{margin:0 0 20px}.event-figure img{width:100%;height:auto;border-radius:var(--radius);box-shadow:var(--shadow);display:block}
+.page-hero-img.wide{aspect-ratio:auto}.page-hero-img.wide img{height:auto}
+.prose table{width:100%;border-collapse:collapse;margin:18px 0;font-size:15px;font-variant-numeric:tabular-nums}
+.prose th{background:var(--teal-deep);color:var(--white);text-align:left;font-weight:600;padding:9px 12px}
+.prose td{padding:8px 12px;border-bottom:1px dashed var(--line)}
+.prose tbody tr:nth-child(even){background:var(--cream)}

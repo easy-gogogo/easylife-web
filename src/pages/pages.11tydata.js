@@ -12,7 +12,7 @@ const meta = (d) => {
   const lang = Lof(d)?.code;
   if (!lang || !d.contentFile) return {};
   const c = merge(load("en", d.contentFile), load(lang, d.contentFile));
-  return d.R ? c.products?.[d.R.key]?.meta ?? {} : c.meta ?? {};
+  return d.R ? (c.products ?? c.events)?.[d.R.key]?.meta ?? {} : c.meta ?? {};
 };
 
 export default {
