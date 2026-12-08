@@ -445,3 +445,10 @@ details.more[open] summary::before{content:"–"}
 .prose th{background:var(--teal-deep);color:var(--white);text-align:left;font-weight:600;padding:9px 12px}
 .prose td{padding:8px 12px;border-bottom:1px dashed var(--line)}
 .prose tbody tr:nth-child(even){background:var(--cream)}
+/* Handy: Events nebeneinander, mit dem Finger nach links/rechts wischen */
+@media (max-width:760px){
+  .event-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:0 -16px;padding:4px 16px 14px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .event-grid::-webkit-scrollbar{display:none}
+  .event-card{flex:0 0 86%;scroll-snap-align:center}
+  .event-grid:has(.event-card:only-child) .event-card{flex-basis:100%}
+}
