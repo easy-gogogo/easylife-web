@@ -73,7 +73,9 @@ p{margin:0}
 .mosaic figure:first-child img{object-position:50% 30%}
 .fig-logo{position:absolute;right:10px;bottom:10px;background:var(--white);border-radius:12px;padding:4px;box-shadow:0 6px 18px rgba(0,0,0,.18)}
 .mosaic .fig-logo img{width:72px;height:72px;object-fit:contain;display:block}
-.mosaic img{width:100%;height:100%;object-fit:cover}
+.mosaic img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.mosaic .fig-link{position:absolute;inset:0;z-index:2}
+.mosaic figure:hover>img{transform:scale(1.03)}
 .mosaic figcaption{position:absolute;left:10px;bottom:10px;background:rgba(26,26,26,.72);color:var(--white);font-family:var(--font-mono);font-size:11.5px;padding:3px 9px;border-radius:999px}
 .pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:40px;padding-top:24px;border-top:1px solid rgba(255,255,255,.16)}
 .pill{display:inline-flex;align-items:center;gap:6px;color:var(--white);text-decoration:none;font-weight:600;font-size:14.5px;padding:8px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.35)}
