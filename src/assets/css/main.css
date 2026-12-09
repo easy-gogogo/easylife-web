@@ -374,7 +374,9 @@ p{margin:0}
 .carousel{position:relative}
 .carousel-track{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;scroll-behavior:smooth}
 .carousel-track::-webkit-scrollbar{display:none}
-.carousel-track img{flex:0 0 100%;scroll-snap-align:start}
+.carousel-track img,.card-img-link{flex:0 0 100%;scroll-snap-align:start}
+.card-img-link{display:block;height:100%}
+.card-img-link img{display:block}
 .card-img:not(.carousel) .carousel-track{overflow:hidden}
 .car-btn{position:absolute;top:50%;transform:translateY(-50%);width:36px;height:36px;border-radius:50%;border:0;background:rgba(255,255,255,.9);color:var(--ink);font-size:22px;line-height:1;cursor:pointer;display:grid;place-items:center;box-shadow:0 4px 12px rgba(0,0,0,.18);opacity:.9}
 .car-btn:hover{opacity:1}

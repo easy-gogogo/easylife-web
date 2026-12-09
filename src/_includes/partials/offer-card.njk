@@ -3,7 +3,7 @@
 <article class="card offer" id="{{ o.id }}">
   <div class="card-img{% if o.images.length > 1 %} carousel{% endif %}">
     <div class="carousel-track">
-      {% for img in o.images %}<img src="{{ img }}" alt="{{ o.title }}{% if o.images.length > 1 %} – {{ loop.index }}/{{ o.images.length }}{% endif %}" loading="lazy" width="800" height="600">{% endfor %}
+      {% for img in o.images %}{% if o.link %}<a class="card-img-link" href="{{ o.link | link }}" tabindex="-1">{% endif %}<img src="{{ img }}" alt="{{ o.title }}{% if o.images.length > 1 %} – {{ loop.index }}/{{ o.images.length }}{% endif %}" loading="lazy" width="800" height="600">{% if o.link %}</a>{% endif %}{% endfor %}
     </div>
     {% if o.images.length > 1 %}
     <button class="car-btn prev" type="button" aria-label="‹">‹</button>
@@ -13,7 +13,7 @@
     {% if share %}{% set shareTarget = "#" + o.id %}{% set shareTitle = o.title %}{% set shareClass = "" %}{% include "partials/share-btn.njk" %}{% endif %}
   </div>
   <div class="card-body">
-    <div class="card-top"><h3 class="card-title">{{ o.title }}</h3>{% if o.price %}<span class="price-tag">{{ o.price }}</span>{% endif %}</div>
+    <div class="card-top"><h3 class="card-title">{% if o.link %}<a href="{{ o.link | link }}">{{ o.title }}</a>{% else %}{{ o.title }}{% endif %}</h3>{% if o.price %}<span class="price-tag">{{ o.price }}</span>{% endif %}</div>
     {% if o.meta.length %}<div class="card-meta">{{ o.meta | join(" · ") }}</div>{% endif %}
     <div class="card-desc">{{ o.short | safe }}</div>
     {% if o.full %}<details class="more"><summary>{{ moreLabel }}</summary><div class="more-body">{{ o.full | safe }}</div></details>{% endif %}
