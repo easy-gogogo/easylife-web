@@ -1,8 +1,8 @@
 # Texte der Seite activities (Französisch). Bilder und Links stehen in en/activities.yml (Zuordnung per id).
 # Preise/Zeiten bei Änderungen in ALLEN Sprachen anpassen (en, de, vi, ko, fr, zh).
 meta:
-  title: Activités à Hội An – Excursions, ateliers et spectacles | EasyLife
-  description: "Des activités choisies à Hội An : SUP au coucher du soleil, fabrication de lanternes, cours de cuisine et de café, tailleurs, Mỹ Sơn, Bà Nà Hills, snorkeling aux îles Cham, spectacles et plus encore — réservation directe par WhatsApp."
+  title: Activités à Hội An – Excursions, ateliers, spectacles | EasyLife
+  description: "Activités choisies à Hội An : SUP au coucher du soleil, lanternes, cours de cuisine et de café, Mỹ Sơn, Bà Nà Hills, snorkeling – réservation par WhatsApp."
 hero:
   eyebrow: Votre guide pour Hội An et ses environs
   title: Que faire à Hội An

@@ -2,8 +2,8 @@
 key: airport
 order: 3
 kicker: "Arrivée · aéroport · transfert"
-title: "De l'aéroport de Da Nang à Hội An : navette, voiture privée ou Grab"
-description: "Comment aller de l'aéroport international de Da Nang à Hội An : navette, voiture privée ou VTC — temps de trajet, où trouver la navette et comment nous pouvons organiser votre transfert."
+title: "De l'aéroport de Da Nang à Hội An : navette, voiture ou Grab"
+description: "De l'aéroport de Da Nang à Hội An : navette, voiture privée ou VTC – temps de trajet, où trouver la navette et comment organiser votre transfert."
 image: /images/transport/airport-shuttle-hoi-an.jpg
 imageAlt: "Minibus navette blanc pour les transferts entre l'aéroport de Da Nang et Hội An"
 related: [transport, motorbikes, hostel]

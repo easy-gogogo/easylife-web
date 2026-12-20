@@ -3,7 +3,7 @@ key: beach
 order: 1
 kicker: "Strand · Unterwegs"
 title: "So kommst du von Hội An zum An Bang Beach"
-description: "Zu Fuß, mit dem Fahrrad, Roller oder Grab: die einfachsten Wege von der Altstadt Hội An und von unseren Häusern in Cẩm An zum An Bang Beach – plus Tipps zum Parken und zur besten Tageszeit."
+description: "Zu Fuß, mit Fahrrad, Roller oder Grab: die einfachsten Wege von der Altstadt Hội An und aus Cẩm An zum An Bang Beach – plus Tipps zu Parken und Tageszeit."
 image: /images/travel-tips/an-bang-beach.jpg
 imageAlt: "Palmen und weißer Sand am An Bang Beach bei Hoi An"
 related: [bicycles, motorbikes, hostel]

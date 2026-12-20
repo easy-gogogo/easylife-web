@@ -7,11 +7,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ title }}</title>
 <meta name="description" content="{{ description }}">
-<link rel="canonical" href="{{ pageKey | abs(lang) }}">
+{% if is404 %}<meta name="robots" content="noindex">
+{% else %}<link rel="canonical" href="{{ pageKey | abs(lang) }}">
 {%- for l in languages %}{% if l.live and routes[pageKey][l.code] %}
 <link rel="alternate" hreflang="{{ l.hreflang or l.code }}" href="{{ pageKey | abs(l.code) }}">
 {%- endif %}{% endfor %}
 <link rel="alternate" hreflang="x-default" href="{{ pageKey | abs('en') }}">
+{% endif %}
 {# Sprache automatisch: Besucher landen auf der Seite in ihrer Browsersprache (sonst Englisch).
    Wer im Sprachmenü selbst wählt, dessen Wahl wird gemerkt. Suchmaschinen werden nie umgeleitet. #}
 <script>

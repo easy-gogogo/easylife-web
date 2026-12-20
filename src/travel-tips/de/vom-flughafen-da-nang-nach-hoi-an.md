@@ -3,7 +3,7 @@ key: airport
 order: 3
 kicker: "Anreise · Flughafen · Transfer"
 title: "Vom Flughafen Da Nang nach Hội An: Shuttle, Privatwagen oder Grab"
-description: "So kommst du vom Flughafen Da Nang nach Hội An: Shuttlebus, Privatwagen oder Fahrdienst – Fahrzeiten, wo du den Shuttle findest und wie wir deinen Transfer organisieren."
+description: "Vom Flughafen Da Nang nach Hội An: Shuttlebus, Privatwagen oder Grab – Fahrzeiten, wo du den Shuttle findest und wie wir deinen Transfer organisieren."
 image: /images/transport/airport-shuttle-hoi-an.jpg
 imageAlt: "Weißer Flughafen-Shuttlebus für Transfers zwischen dem Flughafen Da Nang und Hoi An"
 related: [transport, motorbikes, hostel]

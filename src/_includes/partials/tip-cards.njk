@@ -3,7 +3,7 @@
 <div class="card-grid">
   {% for a in list %}
   <article class="card">
-    <a class="card-img" href="{{ ('tip:' + a.key) | link }}" tabindex="-1" aria-hidden="true"><img src="{{ a.image }}" alt="{{ a.imageAlt }}" loading="lazy" width="800" height="600"></a>
+    <a class="card-img" href="{{ ('tip:' + a.key) | link }}" tabindex="-1" aria-hidden="true"><img sizes="(max-width: 760px) 92vw, 400px" src="{{ a.image }}" alt="{{ a.imageAlt }}" loading="lazy" width="800" height="600"></a>
     <div class="card-body">
       <div class="card-meta">{{ a.kicker }}</div>
       <h3 class="card-title"><a href="{{ ('tip:' + a.key) | link }}">{{ a.title }}</a></h3>

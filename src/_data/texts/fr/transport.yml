@@ -1,8 +1,8 @@
 # Texte der Seite transport (Französisch). Abfahrtszeiten/Preise der Busse stehen NUR in en/transport.yml (bus.north/south.rows).
 # bus.names übersetzt Bus-Typen und Ziele aus diesen Zeilen. Transfer-Preise bei Änderungen in ALLEN Sprachen anpassen.
 meta:
-  title: Bus et transport depuis Hội An – Bus couchette, navette Da Nang, voiture privée | EasyLife
-  description: Horaires des bus couchettes de Hội An vers Huế, Phong Nha, Ninh Bình et plus encore, navette et voiture privée vers l'aéroport de Da Nang, scooter aller simple et tours Easy Rider vers Huế — avec prise en charge gratuite.
+  title: Bus et transport depuis Hội An – Bus couchette, navette, voiture
+  description: Bus couchettes de Hội An vers Huế, Phong Nha, Ninh Bình et plus, navette et voiture vers l'aéroport de Da Nang – avec prise en charge gratuite.
 hero:
   eyebrow: Transferts et trajets dans le Centre du Vietnam
   title: Bus et transport

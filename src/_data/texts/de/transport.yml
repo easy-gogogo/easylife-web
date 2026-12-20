@@ -1,8 +1,8 @@
 # Texte der Seite transport (Deutsch). Abfahrtszeiten/Preise der Busse stehen NUR in en/transport.yml (bus.north/south.rows).
 # bus.names übersetzt Bus-Typen und Ziele aus diesen Zeilen. Transfer-Preise bei Änderungen in ALLEN Sprachen anpassen.
 meta:
-  title: Bus & Transport ab Hội An – Schlafbus, Shuttle nach Da Nang, Privatwagen | EasyLife
-  description: Fahrpläne der Schlafbusse ab Hội An nach Huế, Phong Nha, Ninh Bình und mehr, Shuttlebus und Privatwagen zum Flughafen Da Nang, Roller-Einwegmiete und Easy-Rider-Touren nach Huế – mit kostenloser Abholung.
+  title: Bus & Transport ab Hội An – Schlafbus, Shuttle, Privatwagen
+  description: Schlafbus-Fahrpläne ab Hội An nach Huế, Phong Nha, Ninh Bình & mehr, Shuttle und Privatwagen zum Flughafen Da Nang, Easy-Rider-Touren – mit Gratis-Abholung.
 hero:
   eyebrow: Transfers & Fahrten in Zentralvietnam
   title: Bus & Transport

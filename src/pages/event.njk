@@ -51,7 +51,7 @@ contentFile: events
 {% if g.length %}
 <section class="section">
   <div class="wrap narrow">
-    {% for im in g %}<figure class="event-figure"><img src="{{ im.src }}" alt="{{ im.alt }}" loading="lazy"></figure>{% endfor %}
+    {% for im in g %}<figure class="event-figure"><img sizes="(max-width: 760px) 92vw, 760px" src="{{ im.src }}" alt="{{ im.alt }}" loading="lazy"></figure>{% endfor %}
   </div>
 </section>
 {% endif %}

@@ -1,7 +1,7 @@
 # Verleih (Deutsch)
 meta:
   title: "Verleih in Hoi An – SUP, Roller & Fahrräder | EasyLife"
-  description: "Miete Stand-up-Paddleboards, Roller und Fahrräder direkt in der EasyLife Villa und im Nalani Hostel in Cẩm An, Hội An. Faire Preise, lokale Tipps – schreib uns einfach."
+  description: "Miete SUP-Boards, Roller und Fahrräder direkt in der EasyLife Villa und im Nalani Hostel in Cẩm An, Hội An. Faire Preise, lokale Tipps – schreib uns einfach."
 hero:
   eyebrow: "Verleih · Abholung direkt bei uns"
   title: "Boards, Räder & Roller"
@@ -23,7 +23,7 @@ priceLabels:
 products:
   sup:
     meta:
-      title: "SUP-Verleih Hoi An – Stand-up-Paddling bei Sonnenuntergang | EasyLife"
+      title: "SUP-Verleih Hoi An – Stand-up-Paddling bei Sonnenuntergang"
       description: "Stand-up-Paddleboard in Hội An mieten ab 200K VND. Paddle in den Sonnenuntergang auf dem Fluss – für jedes Alter. Treffpunkt EasyLife Villa."
     name: Stand-up-Paddleboards
     short: "Paddle in den Sonnenuntergang auf dem Fluss. Für jedes Alter – beste Startzeit für den Sonnenuntergang ist 16:30 Uhr."
@@ -51,8 +51,8 @@ products:
       - "Luftaufnahme einer Paddlerin auf türkisem Meer"
   motorbikes:
     meta:
-      title: "Roller mieten Hoi An – Motorroller-Verleih & One-Way nach Huế | EasyLife"
-      description: "Roller mieten in Hội An ab 150K VND pro Tag – alle Größen, elektrisch oder mit Benzin, passend für jeden Führerschein. Abholung im Nalani Hostel oder in der EasyLife Villa. Außerdem: One-Way über den Hải-Vân-Pass nach Huế (700K VND inkl. Gepäcktransport)."
+      title: "Roller mieten Hoi An – Verleih & One-Way nach Huế | EasyLife"
+      description: "Roller mieten in Hội An ab 150K VND pro Tag – alle Größen, elektrisch oder Benzin. Abholung im Nalani Hostel oder der EasyLife Villa. One-Way nach Huế: 700K."
     name: Roller & Motorräder
     short: "Roller ab 150K VND pro Tag – alle Größen, elektrisch oder mit Benzin. Oder als One-Way-Tour über den Hải-Vân-Pass nach Huế."
     meta_line: "Ab 150K / Tag · Elektro & Benzin · alle Größen"
@@ -77,7 +77,7 @@ products:
   bicycles:
     meta:
       title: "Fahrrad mieten Hoi An – Radtour durch die Reisfelder | EasyLife"
-      description: "Entdecke Hội An mit dem Fahrrad: Reisfelder, Gemüsedorf und Altstadt sind von der EasyLife Villa und dem Nalani Hostel aus leicht erreichbar. Fahrräder gratis für Villa-Gäste."
+      description: "Entdecke Hội An mit dem Fahrrad: Reisfelder, Gemüsedorf und Altstadt sind von EasyLife Villa und Nalani Hostel leicht erreichbar. Gratis für Villa-Gäste."
     name: Fahrräder
     short: "Radle durch die Reisfelder und das Gemüsedorf – 20 Minuten bis in die Altstadt. Gratis für Gäste der EasyLife Villa."
     meta_line: "Gratis für Villa-Gäste"
@@ -100,8 +100,8 @@ products:
       - "Radfahrer in den laternengeschmückten Gassen der Altstadt von Hoi An"
   fishing:
     meta:
-      title: "Angelausrüstung mieten Hoi An – Angel, Stuhl & Schirm, 250K | EasyLife"
-      description: "Komplettes Angelset in Hội An mieten für 250K VND ohne Zeitlimit: Rute, Kescher, Posen, Klappstuhl, Schirm und eine Packung Köder gratis. Kostenlos bei uns abholen oder per Grab liefern lassen für 60K pro Strecke."
+      title: "Angelausrüstung mieten Hoi An – Angel, Stuhl & Schirm, 250K"
+      description: "Komplettes Angelset in Hội An für 250K VND ohne Zeitlimit: Rute, Kescher, Posen, Klappstuhl, Schirm & Köder gratis. Gratis abholen oder per Grab (60K)."
     name: Angelausrüstung
     short: "Angel auswerfen, Pose beobachten, abschalten: Rute, Kescher, Stuhl und Schirm zum Einheitspreis – ohne Zeitlimit, die erste Packung Köder gibt's gratis."
     meta_line: "250K pauschal · ohne Zeitlimit · 1 Packung Köder gratis"

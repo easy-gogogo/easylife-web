@@ -3,7 +3,7 @@ key: sunset
 order: 2
 kicker: "Sunset · river · rice fields"
 title: "The best sunset spots in Hội An"
-description: "Where to watch the sunset in Hội An: on the river from a SUP board, in the rice fields by bicycle or along the lantern-lit riverside of the old town — and why the beach is for sunrise."
+description: "Where to watch the sunset in Hội An: on the river from a SUP board, in the rice fields by bicycle or along the lantern-lit riverside of the old town."
 image: /images/rentals/sup/sup-sunset-river-silhouette.jpg
 imageAlt: "Stand-up paddler silhouetted against the orange sunset on the river"
 related: [sup, bicycles, villa]

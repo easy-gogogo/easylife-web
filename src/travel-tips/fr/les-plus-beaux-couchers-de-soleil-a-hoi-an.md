@@ -3,7 +3,7 @@ key: sunset
 order: 2
 kicker: "Coucher de soleil · rivière · rizières"
 title: "Les plus beaux spots pour le coucher de soleil à Hội An"
-description: "Où admirer le coucher de soleil à Hội An : sur la rivière depuis un SUP, dans les rizières à vélo ou le long des berges illuminées de lanternes de la vieille ville — et pourquoi la plage, c'est pour le lever du soleil."
+description: "Où admirer le coucher de soleil à Hội An : sur la rivière en SUP, dans les rizières à vélo ou sur les berges illuminées de la vieille ville."
 image: /images/rentals/sup/sup-sunset-river-silhouette.jpg
 imageAlt: "Silhouette d'un paddler devant le coucher de soleil orangé sur la rivière"
 related: [sup, bicycles, villa]

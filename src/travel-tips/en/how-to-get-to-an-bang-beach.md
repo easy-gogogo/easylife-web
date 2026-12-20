@@ -3,7 +3,7 @@ key: beach
 order: 1
 kicker: "Beach · getting around"
 title: "How to get to An Bang Beach from Hội An"
-description: "Walking, cycling, scooter or Grab: the easiest ways to reach An Bang Beach from Hội An old town and from our houses in Cẩm An — plus tips for parking and the best time to go."
+description: "Walking, cycling, scooter or Grab: the easiest ways to reach An Bang Beach from Hội An old town and Cẩm An – plus parking tips and the best time to go."
 image: /images/travel-tips/an-bang-beach.jpg
 imageAlt: "Palm trees and white sand at An Bang Beach near Hoi An"
 related: [bicycles, motorbikes, hostel]

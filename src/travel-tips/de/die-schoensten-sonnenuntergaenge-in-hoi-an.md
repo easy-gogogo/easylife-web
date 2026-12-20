@@ -3,7 +3,7 @@ key: sunset
 order: 2
 kicker: "Sonnenuntergang · Fluss · Reisfelder"
 title: "Die schönsten Orte für den Sonnenuntergang in Hội An"
-description: "Wo du in Hội An den Sonnenuntergang erlebst: auf dem Fluss vom SUP-Board aus, in den Reisfeldern mit dem Fahrrad oder am laternenbeleuchteten Flussufer der Altstadt – und warum der Strand für den Sonnenaufgang da ist."
+description: "Wo du in Hội An den Sonnenuntergang erlebst: auf dem Fluss vom SUP-Board, in den Reisfeldern mit dem Fahrrad oder am laternenbeleuchteten Altstadtufer."
 image: /images/rentals/sup/sup-sunset-river-silhouette.jpg
 imageAlt: "Silhouette eines Stand-up-Paddlers vor dem orangefarbenen Sonnenuntergang auf dem Fluss"
 related: [sup, bicycles, villa]

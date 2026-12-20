@@ -3,7 +3,7 @@
 <article class="card offer" id="{{ o.id }}">
   <div class="card-img{% if o.images.length > 1 %} carousel{% endif %}">
     <div class="carousel-track">
-      {% for img in o.images %}{% if o.link %}<a class="card-img-link" href="{{ o.link | link }}" tabindex="-1">{% endif %}<img src="{{ img }}" alt="{{ o.title }}{% if o.images.length > 1 %} – {{ loop.index }}/{{ o.images.length }}{% endif %}" loading="lazy" width="800" height="600">{% if o.link %}</a>{% endif %}{% endfor %}
+      {% for img in o.images %}{% if o.link %}<a class="card-img-link" href="{{ o.link | link }}" tabindex="-1">{% endif %}<img sizes="(max-width: 760px) 92vw, 400px" src="{{ img }}" alt="{{ o.title }}{% if o.images.length > 1 %} – {{ loop.index }}/{{ o.images.length }}{% endif %}" loading="lazy" width="800" height="600">{% if o.link %}</a>{% endif %}{% endfor %}
     </div>
     {% if o.images.length > 1 %}
     <button class="car-btn prev" type="button" aria-label="‹">‹</button>

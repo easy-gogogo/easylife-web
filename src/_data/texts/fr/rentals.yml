@@ -1,7 +1,7 @@
 # Verleih (Französisch): Übersicht + ein Block pro Produkt (Schlüssel wie in rentals.json)
 meta:
   title: "Locations à Hội An – SUP, scooters et vélos | EasyLife"
-  description: "Louez des stand-up paddles, des scooters et des vélos directement à l'EasyLife Villa et au Nalani Hostel à Cẩm An, Hội An. Prix justes, conseils locaux — écrivez-nous simplement."
+  description: "Louez SUP, scooters et vélos directement à l'EasyLife Villa et au Nalani Hostel à Cẩm An, Hội An. Prix justes, conseils locaux – écrivez-nous."
 hero:
   eyebrow: "Locations · à récupérer chez nous"
   title: "Planches, vélos et scooters"
@@ -23,7 +23,7 @@ priceLabels:
 products:
   sup:
     meta:
-      title: "Location de SUP à Hội An – Stand-up paddle au coucher du soleil | EasyLife"
+      title: "Location de SUP à Hội An – Paddle au coucher du soleil"
       description: "Louez un stand-up paddle à Hội An dès 200K VND. Pagayez vers le coucher du soleil sur la rivière — pour tous les âges. Point de rendez-vous : EasyLife Villa."
     name: Stand-up paddles
     short: "Pagayez vers le coucher du soleil sur la rivière. Pour tous les âges — le meilleur départ pour le coucher du soleil est à 16 h 30."
@@ -51,8 +51,8 @@ products:
       - "Vue aérienne d'un paddler sur une mer turquoise"
   motorbikes:
     meta:
-      title: "Location de scooters et motos à Hội An – Aller simple vers Huế | EasyLife"
-      description: "Location de scooters à Hội An dès 150K VND par jour — toutes tailles, électriques ou à essence, avec un modèle pour chaque permis. Prise en charge au Nalani Hostel ou à l'EasyLife Villa. Aussi : aller simple par le col de Hải Vân jusqu'à Huế (700K VND, transfert des bagages inclus)."
+      title: "Location de scooters à Hội An – Aller simple vers Huế | EasyLife"
+      description: "Location de scooters à Hội An dès 150K VND/jour – toutes tailles, électriques ou essence. Retrait à l'auberge ou à la villa. Aller simple vers Huế : 700K."
     name: Motos et scooters
     short: "Scooters dès 150K VND par jour — toutes tailles, électriques ou à essence. Ou un aller simple par le col de Hải Vân jusqu'à Huế."
     meta_line: "Dès 150K / jour · électrique & essence · toutes tailles"
@@ -77,7 +77,7 @@ products:
   bicycles:
     meta:
       title: "Location de vélos à Hội An – À travers les rizières | EasyLife"
-      description: "Découvrez Hội An à vélo : rizières, village maraîcher et vieille ville sont facilement accessibles depuis l'EasyLife Villa et le Nalani Hostel. Vélos gratuits pour les hôtes de la villa."
+      description: "Découvrez Hội An à vélo : rizières, village maraîcher et vieille ville facilement accessibles depuis la villa et l'auberge. Gratuits pour les hôtes de la villa."
     name: Vélos
     short: "Traversez les rizières et le village maraîcher — 20 minutes jusqu'à la vieille ville. Gratuit pour les hôtes de l'EasyLife Villa."
     meta_line: "Gratuit pour les hôtes de la villa"
@@ -100,8 +100,8 @@ products:
       - "Des cyclistes dans les rues illuminées de lanternes de la vieille ville de Hội An"
   fishing:
     meta:
-      title: "Location de matériel de pêche Hoi An – canne, chaise & parasol, 250K | EasyLife"
-      description: "Louez un kit de pêche complet à Hội An pour 250K VND sans limite de temps : canne, épuisettes, flotteurs, chaise pliante, parasol et un sachet d'appât offert. Retrait gratuit chez nous ou livraison par Grab pour 60K par trajet."
+      title: "Location de matériel de pêche Hoi An – kit complet 250K"
+      description: "Kit de pêche complet à Hội An pour 250K VND sans limite de temps : canne, épuisettes, chaise, parasol et appât offert. Retrait gratuit ou livraison Grab."
     name: Matériel de pêche
     short: "Lancez la ligne, observez le flotteur, déconnectez : canne, épuisettes, chaise et parasol à prix unique — sans limite de temps, le premier sachet d'appât est offert."
     meta_line: "250K forfait · sans limite de temps · 1 sachet d'appât offert"

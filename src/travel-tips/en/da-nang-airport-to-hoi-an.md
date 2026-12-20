@@ -3,7 +3,7 @@ key: airport
 order: 3
 kicker: "Arrival · airport · transfer"
 title: "From Da Nang Airport to Hội An: shuttle, private car or Grab"
-description: "How to get from Da Nang International Airport to Hội An: shuttle bus, private car or ride-hailing — travel times, where to find the shuttle, and how we can arrange your transfer."
+description: "How to get from Da Nang Airport to Hội An: shuttle bus, private car or Grab – travel times, where to find the shuttle and how we arrange your transfer."
 image: /images/transport/airport-shuttle-hoi-an.jpg
 imageAlt: "White airport shuttle minibus for transfers between Da Nang airport and Hoi An"
 related: [transport, motorbikes, hostel]

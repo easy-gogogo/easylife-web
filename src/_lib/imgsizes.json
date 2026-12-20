@@ -1,0 +1,815 @@
+{
+"/images/about/owners-lan-and-martin": {
+"v": [
+480,
+800
+],
+"w": 986
+},
+"/images/brand/logos/easylife-hoian-logo": {
+"v": [
+480,
+800,
+1200
+],
+"w": 1255
+},
+"/images/events/christmas-dinner-2026": {
+"v": [
+480,
+800,
+1200
+],
+"w": 1312
+},
+"/images/events/christmas-menu-2026": {
+"v": [
+480,
+800,
+1200
+],
+"w": 1264
+},
+"/images/events/new-year-eve-2026": {
+"v": [
+480,
+800,
+1200
+],
+"w": 1600
+},
+"/images/food/illustration-chips": {
+"v": [
+480
+],
+"w": 722
+},
+"/images/food/illustration-grilled-cheese": {
+"v": [
+480,
+800,
+1200
+],
+"w": 2136
+},
+"/images/food/illustration-sandwich": {
+"v": [
+480,
+800
+],
+"w": 819
+},
+"/images/food/vietnamese-salad-chopsticks": {
+"v": [
+480,
+800
+],
+"w": 1200
+},
+"/images/hostel/nalani-hostel-4-minutes-to-beach": {
+"v": [
+480,
+800
+],
+"w": 820
+},
+"/images/hostel/nalani-hostel-exterior": {
+"v": [
+480,
+800
+],
+"w": 835
+},
+"/images/hostel/nalani-hostel-guests-scooter": {
+"v": [
+480,
+800
+],
+"w": 1200
+},
+"/images/hostel/nalani-hostel-pool-aerial": {
+"v": [
+480,
+800
+],
+"w": 1190
+},
+"/images/hostel/nalani-hostel-pool-friends": {
+"v": [
+480,
+800,
+1200
+],
+"w": 1800
+},
+"/images/hostel/nalani-hostel-pool-guests": {
+"v": [
+480,
+800
+],
+"w": 1024
+},
+"/images/hostel/nalani-hostel-pool-volleyball": {
+"v": [
+480,
+800
+],
+"w": 1200
+},
+"/images/hostel/nalani-hostel-private-room": {
+"v": [
+480,
+800
+],
+"w": 1200
+},
+"/images/hostel/nalani-hostel-terrace-hero": {
+"v": [
+480,
+800,
+1200
+],
+"w": 1800
+},
+"/images/hostel/nalani-hostel-terrace-swings": {
+"v": [
+480,
+800
+],
+"w": 807
+},
+"/images/hotel/easylife-villa-balcony-chairs": {
+"v": [
+480,
+800,
+1200
+],
+"w": 1280
+},
+"/images/hotel/easylife-villa-breakfast-crepes": {
+"v": [
+480,
+800
+],
+"w": 1095
+},
+"/images/hotel/easylife-villa-deluxe-double-room": {
+"v": [
+480,
+800,
+1200
+],
+"w": 1800
+},
+"/images/hotel/easylife-villa-exterior": {
+"v": [
+480,
+800,
+1200
+],
+"w": 1639
+},
+"/images/hotel/easylife-villa-family-room": {
+"v": [
+480
+],
+"w": 768
+},
+"/images/hotel/easylife-villa-guest-balcony": {
+"v": [
+480,
+800
+],
+"w": 1200
+},
+"/images/hotel/easylife-villa-pool-couple": {
+"v": [
+480,
+800
+],
+"w": 1024
+},
+"/images/hotel/easylife-villa-pool-hanging-chair": {
+"v": [
+480,
+800
+],
+"w": 1024
+},
+"/images/hotel/easylife-villa-room-desk": {
+"v": [
+480,
+800
+],
+"w": 1024
+},
+"/images/hotel/easylife-villa-triple-room": {
+"v": [
+480
+],
+"w": 768
+},
+"/images/rentals/bicycles/bicycle-yellow-wall": {
+"v": [
+480,
+800,
+1200
+],
+"w": 1472
+},
+"/images/rentals/fishing/fishing-gear-rental-hoi-an-1": {
+"v": [
+480,
+800,
+1200
+],
+"w": 1600
+},
+"/images/rentals/fishing/fishing-gear-rental-hoi-an-2": {
+"v": [
+480,
+800,
+1200
+],
+"w": 1600
+},
+"/images/rentals/fishing/fishing-gear-rental-hoi-an-3": {
+"v": [
+480,
+800,
+1200
+],
+"w": 1600
+},
+"/images/rentals/motorbikes/scooter-rental-hai-van-pass": {
+"v": [
+480,
+800,
+1200
+],
+"w": 1408
+},
+"/images/rentals/sup/sup-aerial-turquoise-sea": {
+"v": [
+480,
+800,
+1200
+],
+"w": 1800
+},
+"/images/rentals/sup/sup-child-paddling-river": {
+"v": [
+480,
+800
+],
+"w": 816
+},
+"/images/rentals/sup/sup-river-paddler-palms": {
+"v": [
+480,
+800
+],
+"w": 816
+},
+"/images/rentals/sup/sup-sign-orange": {
+"v": [
+480,
+800,
+1200
+],
+"w": 1800
+},
+"/images/rentals/sup/sup-sunset-group-river": {
+"v": [
+480,
+800,
+1200
+],
+"w": 1800
+},
+"/images/rentals/sup/sup-sunset-river-silhouette": {
+"v": [
+480,
+800,
+1200
+],
+"w": 1800
+},
+"/images/rentals/sup/sup-sunset-sea-silhouette": {
+"v": [
+480,
+800
+],
+"w": 1200
+},
+"/images/tours/atv-tour/atv-tour-1": {
+"v": [
+480
+],
+"w": 720
+},
+"/images/tours/atv-tour/atv-tour-3": {
+"v": [
+480,
+800
+],
+"w": 960
+},
+"/images/tours/ba-na-hills/ba-na-hills-2": {
+"v": [
+480,
+800,
+1200
+],
+"w": 1600
+},
+"/images/tours/ba-na-hills/ba-na-hills-3": {
+"v": [
+480,
+800,
+1200
+],
+"w": 1600
+},
+"/images/tours/bach-ma-national-park/bach-ma-national-park-1": {
+"v": [
+480,
+800
+],
+"w": 1200
+},
+"/images/tours/bach-ma-national-park/bach-ma-national-park-2": {
+"v": [
+480,
+800
+],
+"w": 1200
+},
+"/images/tours/bach-ma-national-park/bach-ma-national-park-3": {
+"v": [
+480,
+800,
+1200
+],
+"w": 1600
+},
+"/images/tours/bamboo-workshop-hoi-an/bamboo-workshop-hoi-an-1": {
+"v": [
+480,
+800,
+1200
+],
+"w": 1600
+},
+"/images/tours/bamboo-workshop-hoi-an/bamboo-workshop-hoi-an-2": {
+"v": [
+480
+],
+"w": 720
+},
+"/images/tours/bamboo-workshop-hoi-an/bamboo-workshop-hoi-an-3": {
+"v": [
+480
+],
+"w": 720
+},
+"/images/tours/banh-mi-class-hoi-an/banh-mi-class-hoi-an-1": {
+"v": [
+480,
+800
+],
+"w": 1200
+},
+"/images/tours/banh-mi-class-hoi-an/banh-mi-class-hoi-an-2": {
+"v": [
+480,
+800
+],
+"w": 1200
+},
+"/images/tours/banh-mi-class-hoi-an/banh-mi-class-hoi-an-3": {
+"v": [
+480,
+800
+],
+"w": 1200
+},
+"/images/tours/coffee-class-hoi-an/coffee-class-hoi-an-1": {
+"v": [
+480,
+800
+],
+"w": 1200
+},
+"/images/tours/coffee-class-hoi-an/coffee-class-hoi-an-2": {
+"v": [
+480,
+800
+],
+"w": 1066
+},
+"/images/tours/coffee-class-hoi-an/coffee-class-hoi-an-3": {
+"v": [
+480,
+800,
+1200
+],
+"w": 1600
+},
+"/images/tours/cooking-class-hoi-an/cooking-class-hoi-an-1": {
+"v": [
+480,
+800,
+1200
+],
+"w": 1600
+},
+"/images/tours/cooking-class-hoi-an/cooking-class-hoi-an-2": {
+"v": [
+480,
+800
+],
+"w": 900
+},
+"/images/tours/cooking-class-hoi-an/cooking-class-hoi-an-3": {
+"v": [
+480,
+800
+],
+"w": 1152
+},
+"/images/tours/duck-stop-hoi-an/duck-stop-hoi-an-1": {
+"v": [
+480,
+800
+],
+"w": 1050
+},
+"/images/tours/duck-stop-hoi-an/duck-stop-hoi-an-2": {
+"v": [
+480,
+800
+],
+"w": 1050
+},
+"/images/tours/duck-stop-hoi-an/duck-stop-hoi-an-3": {
+"v": [
+480,
+800
+],
+"w": 1050
+},
+"/images/tours/fishing-gear-rental-hoi-an/fishing-gear-rental-hoi-an-1": {
+"v": [
+480,
+800
+],
+"w": 1200
+},
+"/images/tours/fishing-gear-rental-hoi-an/fishing-gear-rental-hoi-an-2": {
+"v": [
+480,
+800
+],
+"w": 1200
+},
+"/images/tours/fishing-gear-rental-hoi-an/fishing-gear-rental-hoi-an-3": {
+"v": [
+480,
+800
+],
+"w": 1200
+},
+"/images/tours/hoi-an-jewelry-making/hoi-an-jewelry-making-1": {
+"v": [
+480,
+800
+],
+"w": 852
+},
+"/images/tours/hoi-an-jewelry-making/hoi-an-jewelry-making-2": {
+"v": [
+480,
+800,
+1200
+],
+"w": 1280
+},
+"/images/tours/hoi-an-jewelry-making/hoi-an-jewelry-making-3": {
+"v": [
+480,
+800,
+1200
+],
+"w": 1280
+},
+"/images/tours/hoi-an-memories-show/hoi-an-memories-show-1": {
+"v": [
+480,
+800
+],
+"w": 1000
+},
+"/images/tours/hoi-an-memories-show/hoi-an-memories-show-2": {
+"v": [
+480,
+800
+],
+"w": 1186
+},
+"/images/tours/hoi-an-memories-show/hoi-an-memories-show-3": {
+"v": [
+480,
+800
+],
+"w": 1200
+},
+"/images/tours/langur-monkey-spotting/langur-monkey-spotting-1": {
+"v": [
+480,
+800,
+1200
+],
+"w": 1600
+},
+"/images/tours/langur-monkey-spotting/langur-monkey-spotting-2": {
+"v": [
+480,
+800,
+1200
+],
+"w": 1600
+},
+"/images/tours/langur-monkey-spotting/langur-monkey-spotting-3": {
+"v": [
+480,
+800,
+1200
+],
+"w": 1600
+},
+"/images/tours/lantern-making-hoi-an/lantern-making-hoi-an-1": {
+"v": [
+480,
+800,
+1200
+],
+"w": 1600
+},
+"/images/tours/lantern-making-hoi-an/lantern-making-hoi-an-2": {
+"v": [
+480,
+800,
+1200
+],
+"w": 1296
+},
+"/images/tours/lantern-making-hoi-an/lantern-making-hoi-an-3": {
+"v": [
+480,
+800,
+1200
+],
+"w": 1350
+},
+"/images/tours/leather-workshop-hoi-an/leather-workshop-hoi-an-1": {
+"v": [
+480,
+800,
+1200
+],
+"w": 1600
+},
+"/images/tours/leather-workshop-hoi-an/leather-workshop-hoi-an-2": {
+"v": [
+480,
+800
+],
+"w": 1200
+},
+"/images/tours/leather-workshop-hoi-an/leather-workshop-hoi-an-3": {
+"v": [
+480,
+800
+],
+"w": 1200
+},
+"/images/tours/lune-bamboo-show-hoi-an/lune-bamboo-show-hoi-an-1": {
+"v": [
+480,
+800,
+1200
+],
+"w": 1600
+},
+"/images/tours/lune-bamboo-show-hoi-an/lune-bamboo-show-hoi-an-2": {
+"v": [
+480,
+800,
+1200
+],
+"w": 1600
+},
+"/images/tours/lune-bamboo-show-hoi-an/lune-bamboo-show-hoi-an-3": {
+"v": [
+480,
+800,
+1200
+],
+"w": 1600
+},
+"/images/tours/my-son-sanctuary/my-son-sanctuary-1": {
+"v": [
+480,
+800,
+1200
+],
+"w": 1600
+},
+"/images/tours/my-son-sanctuary/my-son-sanctuary-2": {
+"v": [
+480,
+800,
+1200
+],
+"w": 1205
+},
+"/images/tours/sea-trek-under-water-walking/sea-trek-under-water-walking-1": {
+"v": [
+480,
+800,
+1200
+],
+"w": 1600
+},
+"/images/tours/sea-trek-under-water-walking/sea-trek-under-water-walking-2": {
+"v": [
+480,
+800,
+1200
+],
+"w": 1600
+},
+"/images/tours/sea-trek-under-water-walking/sea-trek-under-water-walking-3": {
+"v": [
+480,
+800
+],
+"w": 1080
+},
+"/images/tours/snorkeling-diving-hoi-an/snorkeling-diving-hoi-an-1": {
+"v": [
+480,
+800,
+1200
+],
+"w": 1600
+},
+"/images/tours/snorkeling-diving-hoi-an/snorkeling-diving-hoi-an-2": {
+"v": [
+480,
+800,
+1200
+],
+"w": 1600
+},
+"/images/tours/snorkeling-diving-hoi-an/snorkeling-diving-hoi-an-3": {
+"v": [
+480,
+800,
+1200
+],
+"w": 1600
+},
+"/images/tours/sup-hoi-an/sup-hoi-an-1": {
+"v": [
+480,
+800
+],
+"w": 896
+},
+"/images/tours/sup-hoi-an/sup-hoi-an-2": {
+"v": [
+480,
+800,
+1200
+],
+"w": 1600
+},
+"/images/tours/sup-hoi-an/sup-hoi-an-3": {
+"v": [
+480,
+800,
+1200
+],
+"w": 1468
+},
+"/images/tours/tailor-hoi-an/tailor-hoi-an-2": {
+"v": [
+480
+],
+"w": 720
+},
+"/images/tours/tailor-hoi-an/tailor-hoi-an-3": {
+"v": [
+480
+],
+"w": 720
+},
+"/images/tours/wood-carving/wood-carving-1": {
+"v": [
+480,
+800
+],
+"w": 1067
+},
+"/images/tours/wood-carving/wood-carving-2": {
+"v": [
+480,
+800
+],
+"w": 1067
+},
+"/images/tours/wood-carving/wood-carving-3": {
+"v": [
+480,
+800
+],
+"w": 1067
+},
+"/images/tours/woodart-course-hoi-an/woodart-course-hoi-an-1": {
+"v": [
+480,
+800,
+1200
+],
+"w": 1280
+},
+"/images/tours/woodart-course-hoi-an/woodart-course-hoi-an-2": {
+"v": [
+480,
+800,
+1200
+],
+"w": 1600
+},
+"/images/tours/woodart-course-hoi-an/woodart-course-hoi-an-3": {
+"v": [
+480,
+800
+],
+"w": 1200
+},
+"/images/transport/airport-shuttle-hoi-an": {
+"v": [
+480,
+800
+],
+"w": 1024
+},
+"/images/transport/private-car-hoi-an": {
+"v": [
+480,
+800
+],
+"w": 1035
+},
+"/images/travel-tips/an-bang-beach": {
+"v": [
+480,
+800,
+1200
+],
+"w": 1800
+},
+"/images/travel-tips/hoi-an-japanese-covered-bridge": {
+"v": [
+480,
+800,
+1200
+],
+"w": 1353
+},
+"/images/travel-tips/hoi-an-old-town-cycling": {
+"v": [
+480,
+800
+],
+"w": 1097
+},
+"/images/travel-tips/hoi-an-old-town-rooftops-sunset": {
+"v": [
+480,
+800
+],
+"w": 1173
+},
+"/images/travel-tips/hoi-an-riverside-houses": {
+"v": [
+480,
+800,
+1200
+],
+"w": 1800
+}
+}

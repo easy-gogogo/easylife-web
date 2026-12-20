@@ -8,7 +8,7 @@
       {% for x in upsell %}{% set skip = upsellSkip or [] %}{% if not (x.page in skip) and not (x.key in skip) %}{% set t = s.items[x.key] %}
       {% set href = (x.page | link) + ("#" + x.anchor if x.anchor else "") %}
       <a class="up" href="{{ href }}">
-        <span class="up-img"><img src="{{ x.image }}" alt="{{ t.title }}" loading="lazy" width="600" height="450"></span>
+        <span class="up-img"><img sizes="(max-width: 760px) 92vw, 400px" src="{{ x.image }}" alt="{{ t.title }}" loading="lazy" width="600" height="450"></span>
         <span class="up-body"><b>{{ t.title }}</b><small>{{ t.text }}</small>
           <span class="up-price">{% if x.vnd %}{{ ("ui" | cx).common.from }} {{ x.vnd | vndShort }} VND{% else %}{{ s.onRequest }}{% endif %} {{ icon("arrow", 16) }}</span></span>
       </a>

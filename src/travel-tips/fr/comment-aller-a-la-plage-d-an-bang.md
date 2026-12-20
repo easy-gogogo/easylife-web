@@ -3,7 +3,7 @@ key: beach
 order: 1
 kicker: "Plage · se déplacer"
 title: "Comment aller à la plage d'An Bang depuis Hội An"
-description: "À pied, à vélo, en scooter ou en Grab : les moyens les plus simples de rejoindre la plage d'An Bang depuis la vieille ville de Hội An et depuis nos maisons à Cẩm An — avec des conseils pour se garer et le meilleur moment pour y aller."
+description: "À pied, à vélo, en scooter ou en Grab : comment rejoindre la plage d'An Bang depuis la vieille ville et Cẩm An – conseils parking et meilleur moment."
 image: /images/travel-tips/an-bang-beach.jpg
 imageAlt: "Palmiers et sable blanc sur la plage d'An Bang près de Hội An"
 related: [bicycles, motorbikes, hostel]

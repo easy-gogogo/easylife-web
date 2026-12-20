@@ -1,8 +1,8 @@
 # Texte der Seite transport (Vietnamesisch). Abfahrtszeiten/Preise der Busse stehen NUR in en/transport.yml (bus.north/south.rows).
 # bus.names übersetzt Bus-Typen und Ziele aus diesen Zeilen. Transfer-Preise bei Änderungen in ALLEN Sprachen anpassen.
 meta:
-  title: Xe khách & di chuyển từ Hội An – Xe giường nằm, xe đưa đón Đà Nẵng, xe riêng | EasyLife
-  description: Lịch xe giường nằm từ Hội An đi Huế, Phong Nha, Ninh Bình và nhiều nơi khác, xe shuttle và xe riêng ra sân bay Đà Nẵng, xe máy một chiều và tour Easy Rider ra Huế — đón miễn phí tại chỗ ở.
+  title: Xe khách từ Hội An – Giường nằm, xe đưa đón, xe riêng | EasyLife
+  description: Lịch xe giường nằm từ Hội An đi Huế, Phong Nha, Ninh Bình và nơi khác, xe ra sân bay Đà Nẵng, xe máy một chiều, Easy Rider – đón miễn phí.
 hero:
   eyebrow: Đưa đón & di chuyển ở miền Trung
   title: Xe khách & di chuyển

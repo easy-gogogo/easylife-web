@@ -1,0 +1,37 @@
+---
+pagination: { data: langsFor.home, size: 1, alias: L }
+layout: base.njk
+is404: true
+pageKey: home
+t404:
+  en: { title: "Page not found | EasyLife Hội An", h: "Oops – this page doesn't exist", p: "The link may be old or mistyped. No worries – here's where you can continue:", wa: "Or just ask us on WhatsApp – we're happy to help!" }
+  de: { title: "Seite nicht gefunden | EasyLife Hội An", h: "Hoppla – diese Seite gibt es nicht", p: "Vielleicht ist der Link veraltet oder vertippt. Kein Problem – hier geht's weiter:", wa: "Oder frag uns einfach per WhatsApp – wir helfen gern!" }
+  vi: { title: "Không tìm thấy trang | EasyLife Hội An", h: "Rất tiếc – trang này không tồn tại", p: "Có thể đường dẫn đã cũ hoặc bị gõ sai. Bạn có thể tiếp tục tại đây:", wa: "Hoặc nhắn cho chúng tôi qua WhatsApp – chúng tôi luôn sẵn lòng giúp!" }
+  ko: { title: "페이지를 찾을 수 없습니다 | EasyLife Hội An", h: "이 페이지는 존재하지 않습니다", p: "링크가 오래되었거나 잘못 입력되었을 수 있어요. 여기에서 계속 둘러보세요:", wa: "또는 WhatsApp으로 편하게 물어보세요!" }
+  fr: { title: "Page introuvable | EasyLife Hội An", h: "Oups – cette page n'existe pas", p: "Le lien est peut-être ancien ou mal saisi. Pas de souci – continuez ici :", wa: "Ou écrivez-nous simplement sur WhatsApp – nous vous aidons volontiers !" }
+  zh: { title: "页面未找到 | EasyLife Hội An", h: "抱歉，此页面不存在", p: "链接可能已过期或输入有误。您可以从这里继续：", wa: "或者直接通过 WhatsApp 联系我们，我们很乐意帮忙！" }
+  ru: { title: "Страница не найдена | EasyLife Hội An", h: "Упс – такой страницы нет", p: "Возможно, ссылка устарела или в ней опечатка. Продолжите отсюда:", wa: "Или просто напишите нам в WhatsApp – мы с радостью поможем!" }
+eleventyComputed:
+  lang: "{{ L.code }}"
+  title: "{{ t404[L.code].title }}"
+  description: "{{ t404[L.code].p }}"
+  permalink: "/{{ L.domain }}{{ L.pathPrefix }}/404.html"
+---
+{% from "partials/icons.njk" import icon %}
+{% set x = t404[lang] %}{% set u = "ui" | cx %}
+<section class="section">
+  <div class="wrap narrow" style="text-align:center;padding-block:40px">
+    <h1>{{ x.h }}</h1>
+    <p class="lead">{{ x.p }}</p>
+    <p class="nf-links">
+      <a href="{{ 'home' | link }}">{{ u.nav.home or 'Home' }}</a>
+      <a href="{{ 'villa' | link }}">{{ u.nav.villa }}</a>
+      <a href="{{ 'hostel' | link }}">{{ u.nav.hostel }}</a>
+      <a href="{{ 'activities' | link }}">{{ u.nav.activities }}</a>
+      <a href="{{ 'rentals' | link }}">{{ u.nav.rentals }}</a>
+      <a href="{{ 'transport' | link }}">{{ u.nav.transport }}</a>
+    </p>
+    <p style="margin-bottom:16px">{{ x.wa }}</p>
+    <a class="btn btn-wa" href="{{ u.cta.waHello | wa }}" target="_blank" rel="noopener">{{ icon("whatsapp", 18) }} WhatsApp</a>
+  </div>
+</section>

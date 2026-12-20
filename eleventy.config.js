@@ -32,10 +32,24 @@ export default function (eleventyConfig) {
 
   // Bilder als WebP ausliefern (kleiner = schneller): <img src="/images/x.jpg"> -> x.webp, wenn src/images/x.webp existiert.
   // Die JPG/PNG bleiben für Vorschaubilder (og:image) und Schema erhalten.
+  // Bilder als WebP ausliefern (kleiner = schneller): <img src="/images/x.jpg"> -> x.webp, wenn src/images/x.webp existiert.
+  // Gibt es kleinere Versionen (tools/make-image-sizes.py -> src/_lib/imgsizes.json), kommt srcset dazu,
+  // damit Handys nicht das große Bild laden. Die JPG/PNG bleiben für Vorschaubilder (og:image) und Schema erhalten.
+  const imgSizes = fs.existsSync("src/_lib/imgsizes.json") ? JSON.parse(fs.readFileSync("src/_lib/imgsizes.json", "utf8")) : {};
   eleventyConfig.addTransform("webp", function (content) {
     if (!(this.page.outputPath || "").endsWith(".html")) return content;
-    return content.replace(/(<img\b[^>]*?\ssrc=")(\/images\/[^"]+)\.(jpe?g|png)"/gi, (m, pre, base, ext) =>
-      fs.existsSync(`src${base}.webp`) ? `${pre}${base}.webp"` : m);
+    return content.replace(/<img\b[^>]*>/gi, (tag) => {
+      const m = tag.match(/\ssrc="(\/images\/[^"]+)\.(jpe?g|png|webp)"/i);
+      if (!m || !fs.existsSync(`src${m[1]}.webp`)) return tag;
+      const base = m[1];
+      let out = tag.replace(m[0], ` src="${base}.webp"`);
+      const info = imgSizes[base];
+      if (info && info.v.length && !/\ssrcset=/.test(out)) {
+        const set = [...info.v.map((w) => `${base}-w${w}.webp ${w}w`), `${base}.webp ${info.w}w`].join(", ");
+        out = out.replace(/^<img\b/i, `<img srcset="${set}"` + (/\ssizes=/.test(out) ? "" : ` sizes="(max-width: 760px) 100vw, 50vw"`));
+      }
+      return out;
+    });
   });
 
   const lang = (ctx) => ctx.lang || "en";

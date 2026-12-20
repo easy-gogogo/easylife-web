@@ -52,7 +52,7 @@ products:
   motorbikes:
     meta:
       title: "Scooter & Motorbike Rental Hoi An – One-Way to Hue | EasyLife"
-      description: "Rent a scooter in Hội An from 150K VND a day — all sizes, electric or petrol, with a bike for every driving licence. Pick-up at Nalani Hostel or EasyLife Villa. Also available: one-way over the Hai Van Pass to Huế (700K VND incl. luggage transfer)."
+      description: "Rent a scooter in Hội An from 150K VND a day – all sizes, electric or petrol. Pick-up at Nalani Hostel or EasyLife Villa. One-way to Huế: 700K incl. luggage."
     name: Motorbikes & scooters
     short: "Scooters from 150K VND a day — all sizes, electric or petrol. Or ride one-way over the Hải Vân Pass to Huế."
     meta_line: "From 150K / day · electric & petrol · all sizes"
@@ -77,7 +77,7 @@ products:
   bicycles:
     meta:
       title: "Bicycle Rental Hoi An – Ride Through the Rice Fields | EasyLife"
-      description: "Explore Hội An by bicycle: rice fields, the vegetable village and the old town are all in easy reach from EasyLife Villa and Nalani Hostel. Free bicycles for villa guests."
+      description: "Explore Hội An by bicycle: rice fields, the vegetable village and the old town are in easy reach from EasyLife Villa and Nalani Hostel. Free for villa guests."
     name: Bicycles
     short: "Ride through the rice fields and the vegetable village — 20 minutes to the old town. Free for EasyLife Villa guests."
     meta_line: "Free for villa guests"
@@ -100,8 +100,8 @@ products:
       - "Cyclists riding through the lantern-lit streets of Hoi An old town"
   fishing:
     meta:
-      title: "Fishing Gear Rental Hoi An – Rod, Chair & Umbrella, 250K | EasyLife"
-      description: "Rent a complete fishing set in Hội An for 250K VND with no time limit: rod, nets, floats, folding chair, umbrella and a free pack of bait. Pick up free at our place or get it delivered by Grab for 60K each way."
+      title: "Fishing Gear Rental Hoi An – Rod, Chair & Umbrella, 250K"
+      description: "Rent a complete fishing set in Hội An for 250K VND, no time limit: rod, nets, floats, chair, umbrella & free bait. Free pick-up or Grab delivery (60K)."
     name: Fishing gear
     short: "Cast your line, watch the float, switch off: rod, nets, chair and umbrella for one flat price — no time limit, and the first pack of bait is free."
     meta_line: "250K flat · no time limit · 1 pack of bait free"
