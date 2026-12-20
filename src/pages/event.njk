@@ -13,12 +13,13 @@ contentFile: events
 {% include "partials/page-hero.njk" %}
 <script type="application/ld+json">{{ {
   "@context": "https://schema.org", "@type": "Event", "name": p.title, "description": description,
-  "startDate": ev.date, "endDate": ev.date, "eventStatus": "https://schema.org/EventScheduled",
+  "startDate": ev.start or ev.date, "endDate": ev.end or ev.date, "eventStatus": "https://schema.org/EventScheduled",
   "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
   "image": ["https://easylifevietnam.com" + ev.image],
   "location": { "@type": "Place", "name": pl.name, "address": { "@type": "PostalAddress", "streetAddress": pl.street, "addressLocality": pl.city, "addressRegion": pl.region, "postalCode": pl.postal, "addressCountry": "VN" } },
-  "organizer": { "@id": "https://easylifevietnam.com/#org" },
-  "offers": { "@type": "Offer", "price": ev.price or 0, "priceCurrency": "VND", "url": R.key | abs(lang), "availability": "https://schema.org/InStock" } if ev.price else undefined
+  "organizer": { "@type": "Organization", "@id": "https://easylifevietnam.com/#org", "name": "EasyLife Hội An", "url": "https://easylifevietnam.com/" },
+  "performer": { "@type": "Organization", "name": pl.name, "url": "https://easylifevietnam.com/" },
+  "offers": { "@type": "Offer", "price": ev.price or 0, "priceCurrency": "VND", "url": R.key | abs(lang), "availability": "https://schema.org/InStock", "validFrom": ev.validFrom }
 } | json | safe }}</script>
 
 <section class="section cream">
