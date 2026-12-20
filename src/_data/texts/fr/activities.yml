@@ -91,6 +91,28 @@ categories:
       <li>Café à l'œuf de Hà Nội</li>
       </ul>
       <p>Durée : 2 heures · Prix : 350 000 VND</p>
+  - id: banh-mi-class
+    title: "Atelier bánh mì"
+    price: "370K VND/pers."
+    meta:
+    - "Début 9h30 / 14h00"
+    - "2 à 12 personnes"
+    short: "Préparez votre propre bánh mì ! Un maître boulanger local vous dévoile les secrets de la célèbre baguette de Hội An – croustillante dehors, moelleuse et parfumée dedans. Repas local inclus."
+    full: |-
+      <video class="offer-video" src="/images/tours/banh-mi-class-hoi-an/banh-mi-class-hoi-an.mp4" poster="/images/tours/banh-mi-class-hoi-an/banh-mi-class-hoi-an-poster.jpg" controls playsinline preload="none" width="720" height="1280"></video>
+      <p><strong>Deux ateliers par jour :</strong> matin 9h30–12h30 (3 h) · après-midi 14h00–16h30 (2 h 30).</p>
+      <p><strong>Au programme :</strong></p>
+      <ul>
+      <li>Accueil et petite introduction à l’histoire du bánh mì vietnamien</li>
+      <li>Découverte des ingrédients et des étapes de fabrication</li>
+      <li>Pétrir, diviser et façonner la pâte vous-même</li>
+      <li>Pousse et cuisson – le secret d’une croûte bien croustillante</li>
+      <li>Terminer et déguster votre propre bánh mì</li>
+      <li>Photo souvenir avec le boulanger</li>
+      <li>Repas local et boisson à la boulangerie</li>
+      </ul>
+      <p><strong>Inclus :</strong> l’atelier complet, ingrédients et ustensiles, accompagnement personnel par le maître boulanger, repas local, boisson.</p>
+      <p><strong>Groupe :</strong> 2 à 12 personnes par atelier, groupes plus grands sur demande. Réservation chez nous via WhatsApp.</p>
   - id: lantern-making
     title: Atelier de fabrication de lanternes
     price: 250K–350K VND

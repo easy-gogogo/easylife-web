@@ -456,3 +456,4 @@ details.more[open] summary::before{content:"–"}
   .event-card{flex:0 0 86%;scroll-snap-align:center}
   .event-grid:has(.event-card:only-child) .event-card{flex-basis:100%}
 }
+.offer-video{display:block;width:100%;max-width:300px;height:auto;aspect-ratio:9/16;margin:4px auto 14px;border-radius:12px;background:#000}

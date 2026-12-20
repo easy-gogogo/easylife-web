@@ -111,6 +111,32 @@ categories:
       <li>Ha Noi Capital Egg coffee</li>
       </ul>
       <p>Duration: 2 hours · Price: 350,000 VND</p>
+  - id: banh-mi-class
+    title: "Bánh Mì Baking Class"
+    price: "370K VND/pers."
+    meta:
+    - "Start 9:30 AM / 2 PM"
+    - "2–12 people"
+    short: "Bake your own bánh mì! A local master baker shows you how the famous Hội An baguette is made – crispy outside, soft and fragrant inside. A local meal is included."
+    images:
+    - /images/tours/banh-mi-class-hoi-an/banh-mi-class-hoi-an-1.jpg
+    - /images/tours/banh-mi-class-hoi-an/banh-mi-class-hoi-an-2.jpg
+    - /images/tours/banh-mi-class-hoi-an/banh-mi-class-hoi-an-3.jpg
+    full: |-
+      <video class="offer-video" src="/images/tours/banh-mi-class-hoi-an/banh-mi-class-hoi-an.mp4" poster="/images/tours/banh-mi-class-hoi-an/banh-mi-class-hoi-an-poster.jpg" controls playsinline preload="none" width="720" height="1280"></video>
+      <p><strong>Two classes daily:</strong> morning 9:30–12:30 (3 hrs) · afternoon 14:00–16:30 (2.5 hrs).</p>
+      <p><strong>What you do:</strong></p>
+      <ul>
+      <li>Welcome and a short introduction to the story of Vietnamese bánh mì</li>
+      <li>Get to know the ingredients and the baking process</li>
+      <li>Knead, portion and shape the dough yourself</li>
+      <li>Proving and baking – the secret of the crispy crust</li>
+      <li>Finish and taste your own bánh mì</li>
+      <li>Souvenir photo with the baker</li>
+      <li>Local meal and a drink at the bakery</li>
+      </ul>
+      <p><strong>Included:</strong> the full class, all ingredients and tools, personal guidance by the master baker, local meal, drink.</p>
+      <p><strong>Group size:</strong> 2–12 people per class, larger groups on request. Book with us via WhatsApp.</p>
   - id: lantern-making
     title: Lantern-Making Workshop
     price: 250K–350K VND

@@ -91,6 +91,28 @@ categories:
       <li>Cà phê trứng Hà Nội</li>
       </ul>
       <p>Thời lượng: 2 giờ · Giá: 350.000 VND</p>
+  - id: banh-mi-class
+    title: "Lớp học làm bánh mì Hội An"
+    price: "370K VND/người"
+    meta:
+    - "Bắt đầu 9:30 / 14:00"
+    - "2–12 khách"
+    short: "Tự tay làm ổ bánh mì của riêng bạn! Nghệ nhân làm bánh địa phương hướng dẫn bí quyết tạo nên ổ bánh mì Hội An nổi tiếng – vỏ giòn bên ngoài, ruột mềm thơm bên trong. Bao gồm bữa ăn địa phương."
+    full: |-
+      <video class="offer-video" src="/images/tours/banh-mi-class-hoi-an/banh-mi-class-hoi-an.mp4" poster="/images/tours/banh-mi-class-hoi-an/banh-mi-class-hoi-an-poster.jpg" controls playsinline preload="none" width="720" height="1280"></video>
+      <p><strong>Hai lớp mỗi ngày:</strong> buổi sáng 9:30–12:30 (3 giờ) · buổi chiều 14:00–16:30 (2,5 giờ).</p>
+      <p><strong>Nội dung:</strong></p>
+      <ul>
+      <li>Đón khách và giới thiệu về bánh mì Việt Nam</li>
+      <li>Giới thiệu nguyên liệu và quy trình làm bánh</li>
+      <li>Tự tay nhào bột, chia bột và tạo hình bánh</li>
+      <li>Tìm hiểu quá trình ủ bột và nướng bánh</li>
+      <li>Hoàn thành và thưởng thức thành phẩm</li>
+      <li>Chụp ảnh lưu niệm cùng nghệ nhân</li>
+      <li>Thưởng thức bữa ăn địa phương và nước uống tại cửa hàng</li>
+      </ul>
+      <p><strong>Giá đã bao gồm:</strong> toàn bộ chương trình, nguyên liệu và dụng cụ, hướng dẫn trực tiếp bởi nghệ nhân, bữa ăn địa phương, nước uống.</p>
+      <p><strong>Số lượng:</strong> 2–12 khách/lớp, nhóm đông hơn vui lòng liên hệ. Đặt chỗ qua WhatsApp của chúng tôi.</p>
   - id: lantern-making
     title: Workshop làm đèn lồng
     price: 250K–350K VND

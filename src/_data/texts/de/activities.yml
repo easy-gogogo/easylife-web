@@ -91,6 +91,28 @@ categories:
       <li>Eierkaffee aus der Hauptstadt Hà Nội</li>
       </ul>
       <p>Dauer: 2 Stunden · Preis: 350.000 VND</p>
+  - id: banh-mi-class
+    title: "Bánh-mì-Backkurs"
+    price: "370K VND/Pers."
+    meta:
+    - "Start 9:30 / 14:00 Uhr"
+    - "2–12 Personen"
+    short: "Back dein eigenes Bánh mì! Ein einheimischer Bäckermeister zeigt dir, wie das berühmte Hội-An-Baguette entsteht – außen knusprig, innen fluffig und duftend. Zum Abschluss gibt es ein lokales Essen."
+    full: |-
+      <video class="offer-video" src="/images/tours/banh-mi-class-hoi-an/banh-mi-class-hoi-an.mp4" poster="/images/tours/banh-mi-class-hoi-an/banh-mi-class-hoi-an-poster.jpg" controls playsinline preload="none" width="720" height="1280"></video>
+      <p><strong>Zwei Kurse täglich:</strong> vormittags 9:30–12:30 Uhr (3 Std.) · nachmittags 14:00–16:30 Uhr (2,5 Std.).</p>
+      <p><strong>Das erwartet dich:</strong></p>
+      <ul>
+      <li>Begrüßung und kleine Einführung in die Geschichte des vietnamesischen Bánh mì</li>
+      <li>Zutaten und Backprozess kennenlernen</li>
+      <li>Teig selbst kneten, portionieren und formen</li>
+      <li>Gehen lassen und Backen – so wird die Kruste richtig knusprig</li>
+      <li>Dein eigenes Bánh mì fertigstellen und probieren</li>
+      <li>Erinnerungsfoto mit dem Bäckermeister</li>
+      <li>Lokales Essen und Getränk im Laden</li>
+      </ul>
+      <p><strong>Im Preis inklusive:</strong> kompletter Kurs, alle Zutaten und Werkzeuge, persönliche Anleitung durch den Bäckermeister, lokales Essen, Getränk.</p>
+      <p><strong>Gruppengröße:</strong> 2–12 Personen pro Kurs, größere Gruppen auf Anfrage. Buchung über uns per WhatsApp.</p>
   - id: lantern-making
     title: Laternen-Workshop
     price: 250K–350K VND
