@@ -91,28 +91,6 @@ categories:
       <li>河内鸡蛋咖啡</li>
       </ul>
       <p>时长：2 小时 · 价格：350,000 越南盾</p>
-  - id: banh-mi-class
-    title: "越南法棍（Bánh mì）烘焙课"
-    price: "每人 370K VND"
-    meta:
-    - "9:30 / 14:00 开始"
-    - "2–12 人"
-    short: "亲手烤制你自己的越南法棍！当地面包师傅教你制作著名的会安法棍——外皮酥脆，内里松软香浓。含当地餐食。"
-    full: |-
-      <video class="offer-video" src="/images/tours/banh-mi-class-hoi-an/banh-mi-class-hoi-an.mp4" poster="/images/tours/banh-mi-class-hoi-an/banh-mi-class-hoi-an-poster.jpg" controls playsinline preload="none" width="720" height="1280"></video>
-      <p><strong>每天两场：</strong>上午 9:30–12:30（3 小时）· 下午 14:00–16:30（2.5 小时）。</p>
-      <p><strong>课程内容：</strong></p>
-      <ul>
-      <li>欢迎及越南法棍的历史简介</li>
-      <li>认识食材和制作流程</li>
-      <li>亲手揉面、分面和整形</li>
-      <li>发酵与烘烤——酥脆外皮的秘诀</li>
-      <li>完成并品尝你自己的法棍</li>
-      <li>与面包师傅合影留念</li>
-      <li>在店内享用当地餐食和饮料</li>
-      </ul>
-      <p><strong>费用包含：</strong>完整课程、所有食材和工具、面包师傅亲自指导、当地餐食、饮料。</p>
-      <p><strong>人数：</strong>每班 2–12 人，更大团体请咨询。请通过我们的 WhatsApp 预订。</p>
   - id: lantern-making
     title: 灯笼制作课
     price: 250K–350K 越南盾
@@ -146,6 +124,28 @@ categories:
 - id: workshops
   title: 手工艺与创意课程
   items:
+  - id: banh-mi-class
+    title: "越南法棍（Bánh mì）烘焙课"
+    price: "每人 370K VND"
+    meta:
+    - "9:30 / 14:00 开始"
+    - "2–12 人"
+    short: "亲手烤制你自己的越南法棍！当地面包师傅教你制作著名的会安法棍——外皮酥脆，内里松软香浓。含当地餐食。"
+    full: |-
+      <video class="offer-video" src="/images/tours/banh-mi-class-hoi-an/banh-mi-class-hoi-an.mp4" poster="/images/tours/banh-mi-class-hoi-an/banh-mi-class-hoi-an-poster.jpg" controls playsinline preload="none" width="720" height="1280"></video>
+      <p><strong>每天两场：</strong>上午 9:30–12:30（3 小时）· 下午 14:00–16:30（2.5 小时）。</p>
+      <p><strong>课程内容：</strong></p>
+      <ul>
+      <li>欢迎及越南法棍的历史简介</li>
+      <li>认识食材和制作流程</li>
+      <li>亲手揉面、分面和整形</li>
+      <li>发酵与烘烤——酥脆外皮的秘诀</li>
+      <li>完成并品尝你自己的法棍</li>
+      <li>与面包师傅合影留念</li>
+      <li>在店内享用当地餐食和饮料</li>
+      </ul>
+      <p><strong>费用包含：</strong>完整课程、所有食材和工具、面包师傅亲自指导、当地餐食、饮料。</p>
+      <p><strong>人数：</strong>每班 2–12 人，更大团体请咨询。请通过我们的 WhatsApp 预订。</p>
   - id: woodart
     title: Woodart 木雕课
     price: 600,000 越南盾

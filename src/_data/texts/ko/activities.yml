@@ -91,28 +91,6 @@ categories:
       <li>하노이 에그 커피</li>
       </ul>
       <p>소요 시간: 2시간 · 가격: 350,000 VND</p>
-  - id: banh-mi-class
-    title: "반미 만들기 클래스"
-    price: "1인 370K VND"
-    meta:
-    - "시작 9:30 / 14:00"
-    - "2–12명"
-    short: "나만의 반미를 직접 구워보세요! 현지 제빵 장인이 겉은 바삭하고 속은 부드럽고 향긋한 호이안 반미의 비법을 알려드립니다. 현지 식사 포함."
-    full: |-
-      <video class="offer-video" src="/images/tours/banh-mi-class-hoi-an/banh-mi-class-hoi-an.mp4" poster="/images/tours/banh-mi-class-hoi-an/banh-mi-class-hoi-an-poster.jpg" controls playsinline preload="none" width="720" height="1280"></video>
-      <p><strong>매일 2회 진행:</strong> 오전 9:30–12:30 (3시간) · 오후 14:00–16:30 (2.5시간).</p>
-      <p><strong>프로그램:</strong></p>
-      <ul>
-      <li>환영 인사와 베트남 반미 이야기 소개</li>
-      <li>재료와 제빵 과정 알아보기</li>
-      <li>직접 반죽하고 나누고 모양 만들기</li>
-      <li>발효와 굽기 – 바삭한 껍질의 비밀</li>
-      <li>나만의 반미 완성하고 맛보기</li>
-      <li>제빵 장인과 기념 사진</li>
-      <li>가게에서 현지 식사와 음료</li>
-      </ul>
-      <p><strong>포함 사항:</strong> 전체 클래스, 모든 재료와 도구, 제빵 장인의 직접 지도, 현지 식사, 음료.</p>
-      <p><strong>인원:</strong> 클래스당 2–12명, 단체는 문의. 예약은 저희 WhatsApp으로 해주세요.</p>
   - id: lantern-making
     title: 등불 만들기 워크숍
     price: 250K–350K VND
@@ -146,6 +124,28 @@ categories:
 - id: workshops
   title: 공예 & 창작 워크숍
   items:
+  - id: banh-mi-class
+    title: "반미 만들기 클래스"
+    price: "1인 370K VND"
+    meta:
+    - "시작 9:30 / 14:00"
+    - "2–12명"
+    short: "나만의 반미를 직접 구워보세요! 현지 제빵 장인이 겉은 바삭하고 속은 부드럽고 향긋한 호이안 반미의 비법을 알려드립니다. 현지 식사 포함."
+    full: |-
+      <video class="offer-video" src="/images/tours/banh-mi-class-hoi-an/banh-mi-class-hoi-an.mp4" poster="/images/tours/banh-mi-class-hoi-an/banh-mi-class-hoi-an-poster.jpg" controls playsinline preload="none" width="720" height="1280"></video>
+      <p><strong>매일 2회 진행:</strong> 오전 9:30–12:30 (3시간) · 오후 14:00–16:30 (2.5시간).</p>
+      <p><strong>프로그램:</strong></p>
+      <ul>
+      <li>환영 인사와 베트남 반미 이야기 소개</li>
+      <li>재료와 제빵 과정 알아보기</li>
+      <li>직접 반죽하고 나누고 모양 만들기</li>
+      <li>발효와 굽기 – 바삭한 껍질의 비밀</li>
+      <li>나만의 반미 완성하고 맛보기</li>
+      <li>제빵 장인과 기념 사진</li>
+      <li>가게에서 현지 식사와 음료</li>
+      </ul>
+      <p><strong>포함 사항:</strong> 전체 클래스, 모든 재료와 도구, 제빵 장인의 직접 지도, 현지 식사, 음료.</p>
+      <p><strong>인원:</strong> 클래스당 2–12명, 단체는 문의. 예약은 저희 WhatsApp으로 해주세요.</p>
   - id: woodart
     title: 우드아트 워크숍
     price: 600,000 VND
