@@ -13,7 +13,7 @@ ogImage: /images/hostel/nalani-hostel-terrace-hero.jpg
     { "@type": "Organization", "@id": "https://easylifevietnam.com/#org", "name": "EasyLife Hoi An", "url": "https://easylifevietnam.com/",
       "logo": "https://easylifevietnam.com/images/brand/logos/easylife-hoian-logo-dark.png", "telephone": site.phone, "email": site.email,
       "founder": [{"@type":"Person","name":"Lan"},{"@type":"Person","name":"Martin"}], "sameAs": site.social | pluck("url") },
-    { "@type": "WebSite", "url": "home" | abs(lang), "name": "EasyLife Hoi An", "inLanguage": lang }
+    { "@type": "WebSite", "url": "home" | abs(lang), "name": ("Einfach Asien" if lang == "de" else "EasyLife Hoi An"), "alternateName": (["einfachasien.com", "EasyLife Hoi An"] if lang == "de" else ["easylifevietnam.com"]), "inLanguage": lang }
   ]
 } | json | safe }}</script>
 
