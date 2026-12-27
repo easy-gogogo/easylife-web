@@ -28,6 +28,7 @@ ogImage: /images/hostel/nalani-hostel-terrace-hero.jpg
         <div class="btn-row">
           <a class="btn btn-yellow" href="#stay">{{ c.hero.ctaRooms }}</a>
           <a class="btn btn-wa" href="{{ (u.cta.waHello + ' ' + u.cta.waStay) | wa }}" target="_blank" rel="noopener">{{ icon("whatsapp") }} {{ c.hero.ctaWhatsapp }}</a>
+          <a class="btn btn-game" href="/game/">🎮 {{ c.game.button }}</a>
         </div>
         <div class="ratings">
           <a class="rating" href="{{ site.reviews.booking.url }}" target="_blank" rel="noopener"><b>{{ site.reviews.booking.score }}</b> Booking.com · {{ site.reviews.booking.count }} {{ c.hero.reviews }}</a>
@@ -48,6 +49,19 @@ ogImage: /images/hostel/nalani-hostel-terrace-hero.jpg
       <a class="pill" href="#about">{{ c.pills.about }}</a>
       <a class="pill" href="#find-us">{{ c.pills.find }}</a>
     </nav>
+  </div>
+</section>
+<section class="game-teaser">
+  <div class="wrap">
+    <a class="game-card" href="/game/">
+      <span class="game-img"><img sizes="(max-width: 760px) 92vw, 560px" src="/images/game/vietnam-adventure-game.jpg" alt="{{ c.game.alt }}" width="1564" height="880" loading="lazy"></span>
+      <span class="game-body">
+        <span class="game-kicker">{{ c.game.kicker }}</span>
+        <span class="game-title">{{ c.game.title }}</span>
+        <span class="game-text">{{ c.game.text }}</span>
+        <span class="btn btn-game">🎮 {{ c.game.button }}</span>
+      </span>
+    </a>
   </div>
 </section>
 

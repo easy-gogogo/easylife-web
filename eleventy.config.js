@@ -1,8 +1,33 @@
 // EasyLife Web – Eleventy-Konfiguration (normalerweise nicht bearbeiten)
 // Ausgabe: _site/<domain>/...  (ein Unterordner je Domain)
 import fs from "node:fs";
+import zlib from "node:zlib";
 import * as yaml from "js-yaml";
 import { merge, urlFor } from "./src/_lib/helpers.js";
+
+
+// Kleines ZIP-Entpacken ohne Zusatzpaket (für game.zip; unterstützt "gespeichert" und "deflate")
+function unzipTo(zipFile, dest) {
+  const buf = fs.readFileSync(zipFile);
+  let eocd = buf.length - 22;
+  while (eocd >= 0 && buf.readUInt32LE(eocd) !== 0x06054b50) eocd--;
+  if (eocd < 0) throw new Error(zipFile + ": kein gültiges ZIP");
+  const count = buf.readUInt16LE(eocd + 10);
+  let p = buf.readUInt32LE(eocd + 16);
+  for (let i = 0; i < count; i++) {
+    const method = buf.readUInt16LE(p + 10), csize = buf.readUInt32LE(p + 20);
+    const nlen = buf.readUInt16LE(p + 28), xlen = buf.readUInt16LE(p + 30), clen = buf.readUInt16LE(p + 32);
+    const local = buf.readUInt32LE(p + 42);
+    const name = buf.toString("utf8", p + 46, p + 46 + nlen);
+    p += 46 + nlen + xlen + clen;
+    if (name.endsWith("/") || name.includes("..")) continue;
+    const start = local + 30 + buf.readUInt16LE(local + 26) + buf.readUInt16LE(local + 28);
+    const data = buf.subarray(start, start + csize);
+    const out = `${dest}/${name}`;
+    fs.mkdirSync(out.slice(0, out.lastIndexOf("/")), { recursive: true });
+    fs.writeFileSync(out, method === 8 ? zlib.inflateRawSync(data) : data);
+  }
+}
 
 export default function (eleventyConfig) {
   // Reste der ersten Version (nicht mehr benutzt)
@@ -24,6 +49,9 @@ export default function (eleventyConfig) {
         filter: (src) => !src.startsWith("src/images/tours/") || fs.statSync(src).isDirectory() || used.has(src),
       });
       fs.cpSync("src/assets", `_site/${domain}/assets`, { recursive: true });
+      // Browser-Spiel unverändert nach /game/: Ordner "game" im Projekt – oder, falls es den nicht gibt, "game.zip" entpacken
+      if (fs.existsSync("game")) fs.cpSync("game", `_site/${domain}/game`, { recursive: true });
+      else if (fs.existsSync("game.zip")) unzipTo("game.zip", `_site/${domain}/game`);
     }
     fs.cpSync("redirects", "_site", { recursive: true });
   });

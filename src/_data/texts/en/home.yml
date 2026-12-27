@@ -90,3 +90,9 @@ find:
   intro: "Both houses are in Cẩm An, between the old town and An Bang beach — about 45 minutes from Da Nang airport."
   villa: { kicker: Hotel, facts: [2 min to the river, Meeting point for SUP] }
   hostel: { kicker: Hostel & homestay, facts: [4 min walk to the beach, 10 min walk to the rice fields] }
+game:
+  kicker: "New"
+  title: "EasyLife – the Vietnam Adventure"
+  text: "Explore Nalani Hostel, EasyLife Villa and Hội An in our free browser game."
+  button: "Play the game"
+  alt: "EasyLife – the Vietnam Adventure"

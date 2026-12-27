@@ -86,3 +86,9 @@ find:
   intro: "两处住所都在锦安，位于古城和安邦海滩之间——距岘港机场约 45 分钟。"
   villa: { kicker: 酒店, facts: [距河边 2 分钟, SUP 集合点] }
   hostel: { kicker: 青旅和民宿, facts: [步行 4 分钟到海滩, 步行 10 分钟到稻田] }
+game:
+  kicker: "新"
+  title: "EasyLife – 越南大冒险"
+  text: "在我们的免费网页游戏中探索 Nalani 青旅、EasyLife 别墅和会安。"
+  button: "开始游戏"
+  alt: "EasyLife – 越南大冒险"

@@ -86,3 +86,9 @@ find:
   intro: "두 숙소 모두 올드타운과 안방 비치 사이의 껌안에 있어요. 다낭 공항에서 약 45분입니다."
   villa: { kicker: 호텔, facts: [강까지 2분, SUP 집합 장소] }
   hostel: { kicker: 호스텔 & 홈스테이, facts: [해변까지 도보 4분, 논까지 도보 10분] }
+game:
+  kicker: "NEW"
+  title: "EasyLife – 베트남 어드벤처"
+  text: "무료 브라우저 게임에서 날라니 호스텔, EasyLife 빌라와 호이안을 탐험해 보세요."
+  button: "게임 하기"
+  alt: "EasyLife – 베트남 어드벤처"

@@ -86,3 +86,9 @@ find:
   intro: "Cả hai ngôi nhà nằm ở Cẩm An, giữa phố cổ và biển An Bàng — cách sân bay Đà Nẵng khoảng 45 phút."
   villa: { kicker: Khách sạn, facts: [2 phút ra sông, Điểm hẹn chèo SUP] }
   hostel: { kicker: Hostel & homestay, facts: [4 phút đi bộ ra biển, 10 phút đi bộ ra đồng lúa] }
+game:
+  kicker: "Mới"
+  title: "EasyLife – Cuộc phiêu lưu Việt Nam"
+  text: "Khám phá Nalani Hostel, EasyLife Villa và Hội An trong trò chơi miễn phí trên trình duyệt."
+  button: "Chơi game"
+  alt: "EasyLife – Cuộc phiêu lưu Việt Nam"
