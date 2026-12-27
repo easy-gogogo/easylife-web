@@ -432,7 +432,7 @@ details.more[open] summary::before{content:"–"}
 
 /* Events (Weihnachten, Silvester …) – Startseite + Eventseite */
 .events-home{padding-top:40px;padding-bottom:40px}
-.event-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:20px}
+.event-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(max(260px,calc((100% - 44px) / 3)),1fr));gap:22px}
 .event-card{display:flex;flex-direction:column;background:var(--white);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);text-decoration:none;color:var(--ink);transition:transform .2s}
 .event-card:hover{transform:translateY(-3px)}
 .event-img img{display:block;width:100%;height:auto}
