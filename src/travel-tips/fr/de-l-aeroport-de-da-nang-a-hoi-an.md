@@ -2,29 +2,22 @@
 key: airport
 order: 3
 kicker: "Arrivée · aéroport · transfert"
-title: "De l'aéroport de Da Nang à Hội An : navette, voiture ou Grab"
-description: "De l'aéroport de Da Nang à Hội An : navette, voiture privée ou VTC – temps de trajet, où trouver la navette et comment organiser votre transfert."
+title: "De l'aéroport de Da Nang à Hội An : voiture privée ou Grab"
+description: "De l'aéroport de Da Nang à Hội An : voiture privée ou VTC – temps de trajet, prix et comment organiser votre transfert."
 image: /images/transport/airport-shuttle-hoi-an.jpg
-imageAlt: "Minibus navette blanc pour les transferts entre l'aéroport de Da Nang et Hội An"
+imageAlt: "Minibus blanc pour les transferts entre l'aéroport de Da Nang et Hội An"
 related: [transport, motorbikes, hostel]
 date: 2026-09-25
 ---
-La plupart de nos hôtes arrivent à l'**aéroport international de Da Nang**. De là, il faut environ **45 minutes** de route jusqu'à nos maisons à Cẩm An. Vous avez trois bonnes options.
+La plupart de nos hôtes arrivent à l'**aéroport international de Da Nang**. De là, il faut environ **45 minutes** de route jusqu'à nos maisons à Cẩm An. Vous avez deux bonnes options.
 
-## 1. La navette — l'option économique
-
-Une navette relie Hội An et Da Nang plusieurs fois par jour, avec des arrêts à l'aéroport, dans le centre de Da Nang et à Hội An.
-
-- **À l'aéroport :** prise en charge à la *porte d'arrivée A4 – terminal national* ; dépose dans le hall des départs du terminal national.
-- **Prix et horaires :** consultez notre [page bus et transport]({{ 'transport' | link }}) pour les départs et le prix actuels.
-
-## 2. La voiture privée — de porte à porte
+## 1. La voiture privée — de porte à porte
 
 L'option la plus reposante, surtout en famille, avec beaucoup de bagages ou un vol tardif. Le chauffeur vous conduit directement à votre hébergement, 24 h/24. Les trajets de nuit entre 22 h et 5 h coûtent un peu plus cher.
 
 Nous réservons des voitures privées pour nos hôtes — envoyez-nous simplement votre numéro de vol et votre heure d'arrivée. → [Voiture privée sur notre page transport]({{ 'transport' | link }})
 
-## 3. Grab ou taxi
+## 2. Grab ou taxi
 
 Les applis de VTC comme Grab fonctionnent à l'aéroport de Da Nang. Assurez-vous d'avoir des données mobiles à l'atterrissage, ou achetez une carte SIM locale à l'aéroport.
 

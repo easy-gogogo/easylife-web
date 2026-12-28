@@ -1,12 +1,12 @@
 # Texte der Seite transport (Vietnamesisch). Abfahrtszeiten/Preise der Busse stehen NUR in en/transport.yml (bus.north/south.rows).
 # bus.names übersetzt Bus-Typen und Ziele aus diesen Zeilen. Transfer-Preise bei Änderungen in ALLEN Sprachen anpassen.
 meta:
-  title: Xe khách từ Hội An – Giường nằm, xe đưa đón, xe riêng | EasyLife
-  description: Lịch xe giường nằm từ Hội An đi Huế, Phong Nha, Ninh Bình và nơi khác, xe ra sân bay Đà Nẵng, xe máy một chiều, Easy Rider – đón miễn phí.
+  title: Xe khách từ Hội An – Giường nằm, xe riêng, Easy Rider | EasyLife
+  description: Lịch xe giường nằm từ Hội An đi Huế, Phong Nha, Ninh Bình và nơi khác, xe riêng ra sân bay Đà Nẵng, xe máy một chiều, Easy Rider – đón miễn phí.
 hero:
   eyebrow: Đưa đón & di chuyển ở miền Trung
   title: Xe khách & di chuyển
-  lead: Thoải mái, đáng tin cậy và đặt trực tiếp với chúng tôi — xe giường nằm, xe shuttle ra Đà Nẵng, xe riêng hay chuyến đi huyền thoại qua đèo Hải Vân.
+  lead: Thoải mái, đáng tin cậy và đặt trực tiếp với chúng tôi — xe giường nằm, xe riêng ra Đà Nẵng hay chuyến đi huyền thoại qua đèo Hải Vân.
   chips:
   - Đón miễn phí ở Hội An
   - Khởi hành hằng ngày
@@ -14,7 +14,7 @@ hero:
   alt: Bên trong xe giường nằm VIP
 filters:
   bus: Giờ xe giường nằm
-  shuttles: Xe shuttle & đưa đón
+  shuttles: Xe riêng & đưa đón
   guide: Xe VIP hay xe limousine
 bus:
   title: Giờ xe khách đường dài
@@ -39,54 +39,10 @@ bus:
     title: Hướng Nam từ Hội An
     wa: vé xe giường nằm (hướng Nam)
 transfers:
-  title: Xe shuttle & đưa đón
+  title: Xe riêng & đưa đón
   ask: Đặt ngay
   more: Thêm thông tin
   items:
-  - id: shuttle-danang
-    title: Xe shuttle đi Đà Nẵng
-    price: 170K VND
-    meta:
-    - Đón tại khách sạn
-    - Khởi hành hằng ngày
-    short: |-
-      <p><strong>Đón tận nơi tại hostel/khách sạn của bạn!</strong></p>
-      <p><strong>Giờ khởi hành từ Hội An:</strong><br/>
-      6:00 · 7:00 · 9:00 · 10:00 · 12:00 · 13:00 · 15:00 · 16:00 · 18:00 · 20:00</p>
-    full: |-
-      <div class="stop-group">
-      <div class="stop-title">✈️ Điểm dừng tại sân bay Đà Nẵng:</div>
-      <ul class="stop-list">
-      <li><strong>Đón:</strong> Cổng đến A4 – Nhà ga quốc nội</li>
-      <li><strong>Trả:</strong> Sảnh đi của Nhà ga quốc nội</li>
-      </ul>
-      </div>
-      <div class="stop-group">
-      <div class="stop-title">🏙️ Điểm dừng trung tâm Đà Nẵng:</div>
-      <ul class="stop-list">
-      <li>Ga Đà Nẵng (Train Cafe ở cổng chính)</li>
-      <li>Bảo tàng Điêu khắc Chăm Đà Nẵng</li>
-      <li>Hiyori Garden Tower – 02 Võ Văn Kiệt</li>
-      <li>A La Carte Beach Hotel – 200 Võ Nguyên Giáp</li>
-      <li>Holiday Beach Hotel – 300 Võ Nguyên Giáp</li>
-      </ul>
-      </div>
-      <div class="stop-group">
-      <div class="stop-title">🏡 Điểm dừng trung tâm Hội An:</div>
-      <ul class="stop-list">
-      <li>Văn phòng Barri Ann Travel – 30/2 Trần Hưng Đạo</li>
-      <li>ATM Agribank – 255 Cửa Đại</li>
-      <li>Silk Village The Tourist – 28 Nguyễn Tất Thành</li>
-      <li>Hoi An iVy Hotel – 01 Đào Duy Từ</li>
-      </ul>
-      </div>
-      <div class="stop-group">
-      <div class="stop-title">🏖️ Điểm dừng khu biển Hội An:</div>
-      <ul class="stop-list">
-      <li>Dahan Spa – 130 Lạc Long Quân</li>
-      <li>Hoi An Beach Resort – 01 Cửa Đại</li>
-      </ul>
-      </div>
   - id: private-car
     title: Xe riêng đi Đà Nẵng
     price: 320K VND

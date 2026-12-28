@@ -2,11 +2,11 @@
 # bus.names übersetzt Bus-Typen und Ziele aus diesen Zeilen. Transfer-Preise bei Änderungen in ALLEN Sprachen anpassen.
 meta:
   title: Автобус Хойан – Хюэ, Нячанг, Дананг, трансфер | EasyLife
-  description: Расписание спальных автобусов из Хойана в Хюэ, Нячанг, Ниньбинь и др., шаттл и трансфер в аэропорт Дананга, байк и Easy Rider в Хюэ – бесплатный трансфер.
+  description: Расписание спальных автобусов из Хойана в Хюэ, Нячанг, Ниньбинь и др., трансфер в аэропорт Дананга, байк и Easy Rider в Хюэ – бесплатный трансфер.
 hero:
   eyebrow: Трансферы и поездки по Центральному Вьетнаму
   title: Автобусы и транспорт
-  lead: Удобно, надёжно и с бронированием прямо у нас – спальный автобус, шаттл в Дананг, частный автомобиль или легендарная поездка через перевал Хайван.
+  lead: Удобно, надёжно и с бронированием прямо у нас – спальный автобус, частный автомобиль в Дананг или легендарная поездка через перевал Хайван.
   chips:
   - Бесплатный трансфер по Хойану
   - Ежедневные рейсы
@@ -14,7 +14,7 @@ hero:
   alt: Салон спального VIP-автобуса
 filters:
   bus: Расписание автобусов
-  shuttles: Шаттлы и трансферы
+  shuttles: Трансферы
   guide: VIP или лимузин
 bus:
   title: Расписание междугородних автобусов
@@ -50,54 +50,10 @@ bus:
     title: На юг из Хойана
     wa: билет на спальный автобус (на юг)
 transfers:
-  title: Шаттлы и трансферы
+  title: Трансферы
   ask: Забронировать
   more: Подробнее
   items:
-  - id: shuttle-danang
-    title: Шаттл-автобус в Дананг
-    price: 170K VND
-    meta:
-    - Забираем из отеля
-    - Ежедневные рейсы
-    short: |-
-      <p><strong>Забираем прямо из вашего хостела/отеля!</strong></p>
-      <p><strong>Отправление из Хойана:</strong><br/>
-      6:00 · 7:00 · 9:00 · 10:00 · 12:00 · 13:00 · 15:00 · 16:00 · 18:00 · 20:00</p>
-    full: |-
-      <div class="stop-group">
-      <div class="stop-title">✈️ Остановки в аэропорту Дананга:</div>
-      <ul class="stop-list">
-      <li><strong>Посадка:</strong> выход прибытия A4 – внутренний терминал</li>
-      <li><strong>Высадка:</strong> зал вылета внутреннего терминала</li>
-      </ul>
-      </div>
-      <div class="stop-group">
-      <div class="stop-title">🏙️ Остановки в центре Дананга:</div>
-      <ul class="stop-list">
-      <li>Ж/д вокзал Дананга (Train Cafe у главного входа)</li>
-      <li>Музей тямской скульптуры, Дананг</li>
-      <li>Hiyori Garden Tower – 02 Vo Van Kiet St.</li>
-      <li>A La Carte Beach Hotel – 200 Vo Nguyen Giap St.</li>
-      <li>Holiday Beach Hotel – 300 Vo Nguyen Giap St.</li>
-      </ul>
-      </div>
-      <div class="stop-group">
-      <div class="stop-title">🏡 Остановки в центре Хойана:</div>
-      <ul class="stop-list">
-      <li>Офис Barri Ann Travel – 30/2 Tran Hung Dao St.</li>
-      <li>Банкомат Agribank – 255 Cua Dai St.</li>
-      <li>Silk Village The Tourist – 28 Nguyen Tat Thanh St.</li>
-      <li>Hoi An iVy Hotel – 01 Dao Duy Tu St.</li>
-      </ul>
-      </div>
-      <div class="stop-group">
-      <div class="stop-title">🏖️ Остановки в пляжной зоне Хойана:</div>
-      <ul class="stop-list">
-      <li>Dahan Spa – 130 Lac Long Quan St.</li>
-      <li>Hoi An Beach Resort – 01 Cua Dai St.</li>
-      </ul>
-      </div>
   - id: private-car
     title: Частный автомобиль в Дананг
     price: 320K VND

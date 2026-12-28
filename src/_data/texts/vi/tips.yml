@@ -50,11 +50,11 @@ faq:
       items:
         - id: travel-options
           q: "Từ Đà Nẵng về Hội An và đi tiếp thế nào?"
-          a: "Từ sân bay Đà Nẵng về Hội An khoảng 45 phút. Bạn có thể đi xe đưa đón, xe riêng hoặc gọi Grab. Để đi tiếp ra Bắc hoặc vào Nam, xe giường nằm là lựa chọn tiết kiệm và thoải mái."
-          tip: "Chúng tôi đặt xe đưa đón sân bay, xe riêng và vé xe giường nằm đi Huế, Phong Nha, Ninh Bình, Hà Nội, Nha Trang, Đà Lạt, Sài Gòn — đón tận nơi bạn ở."
+          a: "Từ sân bay Đà Nẵng về Hội An khoảng 45 phút. Bạn có thể đi xe riêng hoặc gọi Grab. Để đi tiếp ra Bắc hoặc vào Nam, xe giường nằm là lựa chọn tiết kiệm và thoải mái."
+          tip: "Chúng tôi đặt xe riêng ra sân bay và vé xe giường nằm đi Huế, Phong Nha, Ninh Bình, Hà Nội, Nha Trang, Đà Lạt, Sài Gòn — đón tận nơi bạn ở."
           links:
             - { to: "tip:airport", label: "Từ sân bay về Hội An" }
-            - { to: transport, hash: shuttles, label: "Xe đưa đón & xe riêng" }
+            - { to: transport, hash: shuttles, label: "Xe riêng" }
             - { to: transport, hash: bus-times, label: "Vé xe giường nằm" }
         - id: scooter
           q: "Có nên thuê xe máy ở Hội An không?"

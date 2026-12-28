@@ -1,12 +1,12 @@
 # Texte der Seite transport (Deutsch). Abfahrtszeiten/Preise der Busse stehen NUR in en/transport.yml (bus.north/south.rows).
 # bus.names übersetzt Bus-Typen und Ziele aus diesen Zeilen. Transfer-Preise bei Änderungen in ALLEN Sprachen anpassen.
 meta:
-  title: Bus & Transport ab Hội An – Schlafbus, Shuttle, Privatwagen
-  description: Schlafbus-Fahrpläne ab Hội An nach Huế, Phong Nha, Ninh Bình & mehr, Shuttle und Privatwagen zum Flughafen Da Nang, Easy-Rider-Touren – mit Gratis-Abholung.
+  title: Bus & Transport ab Hội An – Schlafbus, Privatwagen, Easy Rider
+  description: Schlafbus-Fahrpläne ab Hội An nach Huế, Phong Nha, Ninh Bình & mehr, Privatwagen zum Flughafen Da Nang, Easy-Rider-Touren – mit Gratis-Abholung.
 hero:
   eyebrow: Transfers & Fahrten in Zentralvietnam
   title: Bus & Transport
-  lead: Bequem, zuverlässig und direkt bei uns buchbar – Schlafbus, Shuttle nach Da Nang, Privatwagen oder die legendäre Fahrt über den Hải-Vân-Pass.
+  lead: Bequem, zuverlässig und direkt bei uns buchbar – Schlafbus, Privatwagen nach Da Nang oder die legendäre Fahrt über den Hải-Vân-Pass.
   chips:
   - Kostenlose Abholung in Hội An
   - Tägliche Abfahrten
@@ -14,7 +14,7 @@ hero:
   alt: Innenansicht eines VIP-Schlafbusses
 filters:
   bus: Schlafbus-Zeiten
-  shuttles: Shuttles & Transfers
+  shuttles: Privatwagen & Transfers
   guide: VIP- oder Limousinenbus
 bus:
   title: Fernbus-Zeiten
@@ -39,54 +39,10 @@ bus:
     title: Richtung Süden ab Hội An
     wa: ein Schlafbus-Ticket (Richtung Süden)
 transfers:
-  title: Shuttles & Transfers
+  title: Privatwagen & Transfers
   ask: Jetzt buchen
   more: Mehr Infos
   items:
-  - id: shuttle-danang
-    title: Shuttlebus nach Da Nang
-    price: 170K VND
-    meta:
-    - Abholung am Hotel
-    - Tägliche Abfahrten
-    short: |-
-      <p><strong>Abholung direkt an deinem Hostel/Hotel!</strong></p>
-      <p><strong>Abfahrtszeiten ab Hội An:</strong><br/>
-      6:00 · 7:00 · 9:00 · 10:00 · 12:00 · 13:00 · 15:00 · 16:00 · 18:00 · 20:00</p>
-    full: |-
-      <div class="stop-group">
-      <div class="stop-title">✈️ Haltestellen am Flughafen Da Nang:</div>
-      <ul class="stop-list">
-      <li><strong>Abholung:</strong> Ankunft Gate A4 – Inlandsterminal</li>
-      <li><strong>Ausstieg:</strong> Abflughalle des Inlandsterminals</li>
-      </ul>
-      </div>
-      <div class="stop-group">
-      <div class="stop-title">🏙️ Haltestellen im Zentrum von Da Nang:</div>
-      <ul class="stop-list">
-      <li>Bahnhof Da Nang (Train Cafe am Haupteingang)</li>
-      <li>Cham-Museum Da Nang</li>
-      <li>Hiyori Garden Tower – 02 Vo Van Kiet St.</li>
-      <li>A La Carte Beach Hotel – 200 Vo Nguyen Giap St.</li>
-      <li>Holiday Beach Hotel – 300 Vo Nguyen Giap St.</li>
-      </ul>
-      </div>
-      <div class="stop-group">
-      <div class="stop-title">🏡 Haltestellen im Zentrum von Hoi An:</div>
-      <ul class="stop-list">
-      <li>Büro von Barri Ann Travel – 30/2 Tran Hung Dao St.</li>
-      <li>Agribank-Geldautomat – 255 Cua Dai St.</li>
-      <li>Silk Village The Tourist – 28 Nguyen Tat Thanh St.</li>
-      <li>Hoi An iVy Hotel – 01 Dao Duy Tu St.</li>
-      </ul>
-      </div>
-      <div class="stop-group">
-      <div class="stop-title">🏖️ Haltestellen im Strandgebiet von Hoi An:</div>
-      <ul class="stop-list">
-      <li>Dahan Spa – 130 Lac Long Quan St.</li>
-      <li>Hoi An Beach Resort – 01 Cua Dai St.</li>
-      </ul>
-      </div>
   - id: private-car
     title: Privatwagen nach Da Nang
     price: 320K VND

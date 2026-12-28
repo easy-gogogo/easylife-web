@@ -108,10 +108,10 @@ faq:
         - id: travel-options
           q: "Wie bewege ich mich am besten durchs Land?"
           a: "Für lange Strecken (zum Beispiel Hanoi – Đà Nẵng) sind Inlandsflüge am schnellsten und günstig. Für mittlere Strecken eignen sich Nachtzüge (Wiedervereinigungsexpress) oder bequeme Schlafbusse. In den Städten nutzt du am besten Ride-Hailing-Apps wie Grab."
-          tip: "Vom Flughafen Đà Nẵng kommst du mit unserem Shuttlebus oder Privatwagen nach Hội An. Für die Weiterreise buchen wir dir den Schlafbus – mit Abholung an der Unterkunft."
+          tip: "Vom Flughafen Đà Nẵng kommst du am besten mit einem Privatwagen, den wir für dich buchen (oder mit Grab), nach Hội An. Für die Weiterreise buchen wir dir den Schlafbus – mit Abholung an der Unterkunft."
           links:
             - { to: "tip:airport", label: "Vom Flughafen nach Hội An" }
-            - { to: transport, hash: shuttles, label: "Shuttle & Privatwagen" }
+            - { to: transport, hash: shuttles, label: "Privatwagen" }
             - { to: transport, hash: bus-times, label: "Schlafbus buchen" }
         - id: scooter
           q: "Sollte ich mir einen Motorroller mieten?"

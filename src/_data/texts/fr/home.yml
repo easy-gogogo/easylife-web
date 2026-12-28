@@ -45,7 +45,7 @@ todo:
   title: À faire
   intro: "Excursions et ateliers soigneusement choisis, billets de bus avec prise en charge gratuite, et nos propres conseils pour Hội An."
   activities: { title: Catalogue d'activités, meta: "Ateliers · excursions · spectacles", text: "Fabrication de lanternes, cours de cuisine et de café, Mỹ Sơn, Bà Nà Hills, snorkeling aux îles Cham — les préférés de nos voyageurs.", cta: Voir les activités, alt: "Des mains façonnent une lanterne en soie sur une armature en bambou dans un atelier de Hội An" }
-  transport: { title: Bus & transport, meta: "Bus couchette · navette Da Nang · voiture privée", text: "Horaires vers Huế, Phong Nha, Ninh Bình et plus encore — tous les trajets avec prise en charge gratuite à votre hébergement à Hội An.", cta: Horaires des bus, alt: "Sièges-cabines en cuir dans un bus couchette limousine" }
+  transport: { title: Bus & transport, meta: "Bus couchette · voiture privée · Easy Rider", text: "Horaires vers Huế, Phong Nha, Ninh Bình et plus encore — tous les trajets avec prise en charge gratuite à votre hébergement à Hội An.", cta: Horaires des bus, alt: "Sièges-cabines en cuir dans un bus couchette limousine" }
   tips: { title: Conseils de voyage, meta: "Plage · vieille ville · se déplacer", text: "Comment aller à la plage, les meilleurs spots pour le coucher du soleil et comment venir depuis l'aéroport de Da Nang — de notre part, directement.", cta: Lire les conseils, alt: "Le pont couvert japonais dans la vieille ville de Hội An" }
 discount:
   eyebrow: Réservez en direct

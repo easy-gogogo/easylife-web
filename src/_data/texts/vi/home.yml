@@ -45,7 +45,7 @@ todo:
   title: Trải nghiệm
   intro: "Tour và workshop chọn lọc, vé xe khách có đón tận nơi, cùng những mẹo riêng của chúng tôi về Hội An."
   activities: { title: Danh mục hoạt động, meta: "Workshop · tour · show diễn", text: "Làm đèn lồng, lớp nấu ăn và pha cà phê, Mỹ Sơn, Bà Nà Hills, lặn ngắm san hô ở Cù Lao Chàm — những trải nghiệm khách yêu thích nhất.", cta: Xem hoạt động, alt: "Đôi tay đang làm đèn lồng lụa trên khung tre ở một xưởng tại Hội An" }
-  transport: { title: Xe buýt & di chuyển, meta: "Xe giường nằm · shuttle Đà Nẵng · xe riêng", text: "Lịch xe đi Huế, Phong Nha, Ninh Bình và nhiều nơi khác — tất cả đều đón miễn phí tại chỗ ở của bạn ở Hội An.", cta: Lịch xe, alt: "Ghế cabin bọc da bên trong xe limousine giường nằm" }
+  transport: { title: Xe buýt & di chuyển, meta: "Xe giường nằm · xe riêng · Easy Rider", text: "Lịch xe đi Huế, Phong Nha, Ninh Bình và nhiều nơi khác — tất cả đều đón miễn phí tại chỗ ở của bạn ở Hội An.", cta: Lịch xe, alt: "Ghế cabin bọc da bên trong xe limousine giường nằm" }
   tips: { title: Cẩm nang du lịch, meta: "Biển · phố cổ · di chuyển", text: "Cách ra biển, những điểm ngắm hoàng hôn đẹp nhất và cách đi từ sân bay Đà Nẵng về đây — do chính chúng tôi viết.", cta: Đọc cẩm nang, alt: "Chùa Cầu ở phố cổ Hội An" }
 discount:
   eyebrow: Đặt trực tiếp

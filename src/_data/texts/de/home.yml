@@ -45,7 +45,7 @@ todo:
   title: Unternehmungen
   intro: "Ausgewählte Touren und Workshops, Bustickets mit kostenloser Abholung und unsere eigenen Tipps für Hội An."
   activities: { title: Aktivitäten-Katalog, meta: "Workshops · Touren · Shows", text: "Laternen basteln, Koch- und Kaffeekurse, Mỹ Sơn, Bà Nà Hills, Schnorcheln auf den Cham-Inseln – die Favoriten unserer Gäste.", cta: Aktivitäten ansehen, alt: "Hände formen eine Seidenlaterne auf einem Bambusgestell in einer Werkstatt in Hoi An" }
-  transport: { title: Bus & Transport, meta: "Schlafbus · Da-Nang-Shuttle · Privatwagen", text: "Fahrpläne nach Huế, Phong Nha, Ninh Bình und mehr – alle Fahrten mit kostenloser Abholung an deiner Unterkunft in Hội An.", cta: Busfahrpläne, alt: "Ledersitze in einem Limousinen-Schlafbus" }
+  transport: { title: Bus & Transport, meta: "Schlafbus · Privatwagen · Easy Rider", text: "Fahrpläne nach Huế, Phong Nha, Ninh Bình und mehr – alle Fahrten mit kostenloser Abholung an deiner Unterkunft in Hội An.", cta: Busfahrpläne, alt: "Ledersitze in einem Limousinen-Schlafbus" }
   tips: { title: Reisetipps, meta: "Strand · Altstadt · Unterwegs", text: "Wie du zum Strand kommst, wo die schönsten Sonnenuntergänge sind und wie du vom Flughafen Da Nang hierher kommst – direkt von uns.", cta: Zu den Tipps, alt: "Die Japanische Brücke in der Altstadt von Hoi An" }
 discount:
   eyebrow: Direkt buchen

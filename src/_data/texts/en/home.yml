@@ -45,7 +45,7 @@ todo:
   title: Things to do
   intro: "Hand-picked tours and workshops, bus tickets with free pick-up, and our own tips for Hội An."
   activities: { title: Activity catalog, meta: "Workshops · tours · shows", text: "Lantern making, cooking and coffee classes, Mỹ Sơn, Bà Nà Hills, snorkelling at Cham Island — the ones our guests love most.", cta: Browse activities, alt: "Hands shaping a silk lantern on a bamboo frame in a Hoi An workshop" }
-  transport: { title: Bus & transport, meta: "Sleeper bus · Da Nang shuttle · private car", text: "Timetables to Huế, Phong Nha, Ninh Bình and more — all rides with free pick-up from your accommodation in Hội An.", cta: Bus times, alt: "Leather cabin seats inside a limousine sleeper bus" }
+  transport: { title: Bus & transport, meta: "Sleeper bus · private car · Easy Rider", text: "Timetables to Huế, Phong Nha, Ninh Bình and more — all rides with free pick-up from your accommodation in Hội An.", cta: Bus times, alt: "Leather cabin seats inside a limousine sleeper bus" }
   tips: { title: Travel tips, meta: "Beach · old town · getting around", text: "How to get to the beach, the best sunset spots and how to get here from Da Nang airport — straight from us.", cta: Read the tips, alt: "The Japanese Covered Bridge in Hoi An old town" }
 discount:
   eyebrow: Book direct

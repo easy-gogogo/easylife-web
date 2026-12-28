@@ -109,10 +109,10 @@ faq:
         - id: travel-options
           q: "What is the best way to travel around Vietnam?"
           a: "For long distances (for example Hanoi to Đà Nẵng), domestic flights are fastest and cheap. For medium distances, night trains (the Reunification Express) or comfortable sleeper buses are a good choice. In cities, ride-hailing apps like Grab are the easiest option."
-          tip: "From Đà Nẵng airport to Hội An, take our shuttle bus or a private car. For your onward journey we book the sleeper bus — with pick-up from your accommodation."
+          tip: "From Đà Nẵng airport to Hội An, take a private car we book for you (or Grab). For your onward journey we book the sleeper bus — with pick-up from your accommodation."
           links:
             - { to: "tip:airport", label: "Airport to Hội An" }
-            - { to: transport, hash: shuttles, label: "Shuttle & private car" }
+            - { to: transport, hash: shuttles, label: "Private car" }
             - { to: transport, hash: bus-times, label: "Book a sleeper bus" }
         - id: scooter
           q: "Should I rent a scooter?"

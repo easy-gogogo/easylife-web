@@ -108,10 +108,10 @@ faq:
         - id: travel-options
           q: "在越南境内怎么出行最方便？"
           a: "长途（例如河内到岘港）坐国内航班最快，也很便宜。中程可以选择夜车（统一铁路）或舒适的卧铺大巴。在城市里，用 Grab 等网约车应用最方便。"
-          tip: "从岘港机场到会安，可以坐我们的机场班车或包车。继续旅行时，我们帮你预订卧铺大巴，含住处接送。"
+          tip: "从岘港机场到会安，可以坐我们帮您预订的包车（或 Grab）。继续旅行时，我们帮你预订卧铺大巴，含住处接送。"
           links:
             - { to: "tip:airport", label: "岘港机场到会安" }
-            - { to: transport, hash: shuttles, label: "班车与包车" }
+            - { to: transport, hash: shuttles, label: "包车" }
             - { to: transport, hash: bus-times, label: "预订卧铺大巴" }
         - id: scooter
           q: "应该租摩托车吗？"

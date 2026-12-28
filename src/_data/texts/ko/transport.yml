@@ -1,12 +1,12 @@
 # Texte der Seite transport (Koreanisch). Abfahrtszeiten/Preise der Busse stehen NUR in en/transport.yml (bus.north/south.rows).
 # bus.names übersetzt Bus-Typen und Ziele aus diesen Zeilen. Transfer-Preise bei Änderungen in ALLEN Sprachen anpassen.
 meta:
-  title: 호이안 출발 버스 & 교통 – 슬리핑 버스, 다낭 셔틀, 전용 차량 | EasyLife
-  description: 호이안에서 후에, 퐁냐, 닌빈 등으로 가는 슬리핑 버스 시간표, 다낭 공항 셔틀버스와 전용 차량, 후에행 편도 스쿠터와 이지라이더 투어 — 무료 픽업 포함.
+  title: 호이안 출발 버스 & 교통 – 슬리핑 버스, 전용 차량, 이지라이더 | EasyLife
+  description: 호이안에서 후에, 퐁냐, 닌빈 등으로 가는 슬리핑 버스 시간표, 다낭 공항 전용 차량, 후에행 편도 스쿠터와 이지라이더 투어 — 무료 픽업 포함.
 hero:
   eyebrow: 베트남 중부 이동 & 교통
   title: 버스 & 교통
-  lead: 편하고 믿을 수 있고, 저희에게 바로 예약할 수 있어요 — 슬리핑 버스, 다낭 셔틀, 전용 차량, 또는 전설적인 하이반 고개 라이딩까지.
+  lead: 편하고 믿을 수 있고, 저희에게 바로 예약할 수 있어요 — 슬리핑 버스, 다낭행 전용 차량, 또는 전설적인 하이반 고개 라이딩까지.
   chips:
   - 호이안 무료 픽업
   - 매일 출발
@@ -14,7 +14,7 @@ hero:
   alt: VIP 슬리핑 버스 내부
 filters:
   bus: 슬리핑 버스 시간
-  shuttles: 셔틀 & 이동
+  shuttles: 전용 차량 & 이동
   guide: VIP vs 리무진 버스
 bus:
   title: 장거리 버스 시간표
@@ -50,54 +50,10 @@ bus:
     title: 호이안 출발 남쪽 방면
     wa: 슬리핑 버스표 (남쪽 방면)
 transfers:
-  title: 셔틀 & 이동
+  title: 전용 차량 & 이동
   ask: 지금 예약
   more: 자세히 보기
   items:
-  - id: shuttle-danang
-    title: 다낭행 셔틀버스
-    price: 170K VND
-    meta:
-    - 호텔 픽업
-    - 매일 출발
-    short: |-
-      <p><strong>호스텔/호텔에서 바로 픽업!</strong></p>
-      <p><strong>호이안 출발 시간:</strong><br/>
-      6:00 · 7:00 · 9:00 · 10:00 · 12:00 · 13:00 · 15:00 · 16:00 · 18:00 · 20:00</p>
-    full: |-
-      <div class="stop-group">
-      <div class="stop-title">✈️ 다낭 공항 정류장:</div>
-      <ul class="stop-list">
-      <li><strong>탑승:</strong> 국내선 터미널 도착 게이트 A4</li>
-      <li><strong>하차:</strong> 국내선 터미널 출발 홀</li>
-      </ul>
-      </div>
-      <div class="stop-group">
-      <div class="stop-title">🏙️ 다낭 시내 정류장:</div>
-      <ul class="stop-list">
-      <li>다낭 기차역 (정문 Train Cafe)</li>
-      <li>다낭 참 조각 박물관</li>
-      <li>Hiyori Garden Tower – 02 Vo Van Kiet St.</li>
-      <li>A La Carte Beach Hotel – 200 Vo Nguyen Giap St.</li>
-      <li>Holiday Beach Hotel – 300 Vo Nguyen Giap St.</li>
-      </ul>
-      </div>
-      <div class="stop-group">
-      <div class="stop-title">🏡 호이안 시내 정류장:</div>
-      <ul class="stop-list">
-      <li>Barri Ann Travel 사무실 – 30/2 Tran Hung Dao St.</li>
-      <li>Agribank ATM – 255 Cua Dai St.</li>
-      <li>Silk Village The Tourist – 28 Nguyen Tat Thanh St.</li>
-      <li>Hoi An iVy Hotel – 01 Dao Duy Tu St.</li>
-      </ul>
-      </div>
-      <div class="stop-group">
-      <div class="stop-title">🏖️ 호이안 해변 지역 정류장:</div>
-      <ul class="stop-list">
-      <li>Dahan Spa – 130 Lac Long Quan St.</li>
-      <li>Hoi An Beach Resort – 01 Cua Dai St.</li>
-      </ul>
-      </div>
   - id: private-car
     title: 다낭행 전용 차량
     price: 320K VND

@@ -108,10 +108,10 @@ faq:
         - id: travel-options
           q: "Comment se déplacer au Vietnam ?"
           a: "Pour les longues distances (par exemple Hanoï – Đà Nẵng), les vols intérieurs sont les plus rapides et bon marché. Pour les distances moyennes, les trains de nuit (le Train de la Réunification) ou les bus-couchettes confortables sont une bonne option. En ville, le plus simple est d'utiliser des applications VTC comme Grab."
-          tip: "De l'aéroport de Đà Nẵng à Hội An, prenez notre navette ou une voiture privée. Pour la suite du voyage, nous réservons votre bus-couchette – avec prise en charge à votre hébergement."
+          tip: "De l'aéroport de Đà Nẵng à Hội An, prenez une voiture privée que nous réservons pour vous (ou Grab). Pour la suite du voyage, nous réservons votre bus-couchette – avec prise en charge à votre hébergement."
           links:
             - { to: "tip:airport", label: "De l'aéroport à Hội An" }
-            - { to: transport, hash: shuttles, label: "Navette & voiture privée" }
+            - { to: transport, hash: shuttles, label: "Voiture privée" }
             - { to: transport, hash: bus-times, label: "Réserver un bus-couchette" }
         - id: scooter
           q: "Faut-il louer un scooter ?"

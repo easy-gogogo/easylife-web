@@ -1,11 +1,11 @@
 # Texte der Seite transport (Englisch). Preise/Zeiten hier ändern.
 meta:
-  title: Bus & Transport from Hội An – Sleeper Bus, Shuttle, Private Car
-  description: Sleeper bus timetables from Hội An to Huế, Phong Nha, Ninh Bình & more, Da Nang airport shuttle, private car and Easy Rider tours – with free pick-up.
+  title: Bus & Transport from Hội An – Sleeper Bus, Private Car, Easy Rider
+  description: Sleeper bus timetables from Hội An to Huế, Phong Nha, Ninh Bình & more, private car to Da Nang airport and Easy Rider tours – with free pick-up.
 hero:
   eyebrow: Transfers & rides in Central Vietnam
   title: Bus & transport
-  lead: Comfortable, reliable and bookable directly with us — sleeper bus, shuttle to Da Nang, private car or the legendary ride over the Hải Vân Pass.
+  lead: Comfortable, reliable and bookable directly with us — sleeper bus, private car to Da Nang or the legendary ride over the Hải Vân Pass.
   chips:
   - Free pick-up in Hội An
   - Daily departures
@@ -13,7 +13,7 @@ hero:
   alt: Inside a VIP sleeper bus
 filters:
   bus: Sleeper bus times
-  shuttles: Shuttles & transfers
+  shuttles: Private car & transfers
   guide: VIP vs limousine bus
 bus:
   title: Long-distance bus times
@@ -63,56 +63,10 @@ bus:
     - ['VIP', 'Sài Gòn', '19:30', '13:00', '1.070.000']
     - ['Limousine', 'Măng Đen', '08:00', '21:30', '650.000']
 transfers:
-  title: Shuttles & transfers
+  title: Private car & transfers
   ask: Book now
   more: More info
   items:
-  - id: shuttle-danang
-    title: Shuttle bus to Da Nang
-    price: 170K VND
-    meta:
-    - Hotel Pickup
-    - Daily departures
-    short: |-
-      <p><strong>Pickup directly from your hostel/hotel!</strong></p>
-      <p><strong>Departure times from Hội An:</strong><br/>
-      6:00 · 7:00 · 9:00 · 10:00 · 12:00 · 13:00 · 15:00 · 16:00 · 18:00 · 20:00</p>
-    images:
-    - /images/transport/airport-shuttle-hoi-an.jpg
-    full: |-
-      <div class="stop-group">
-      <div class="stop-title">✈️ Da Nang Airport Stops:</div>
-      <ul class="stop-list">
-      <li><strong>Pick up:</strong> Arrival Gate A4 – Domestic Terminal</li>
-      <li><strong>Drop off:</strong> Departure Hall of Domestic Terminal</li>
-      </ul>
-      </div>
-      <div class="stop-group">
-      <div class="stop-title">🏙️ Da Nang City Center Stops:</div>
-      <ul class="stop-list">
-      <li>Da Nang Train Station (Train cafe at Main entrance)</li>
-      <li>Cham Museum Da Nang</li>
-      <li>Hiyori Garden Tower – 02 Vo Van Kiet St.</li>
-      <li>A La Carte Beach Hotel – 200 Vo Nguyen Giap St.</li>
-      <li>Holiday Beach Hotel – 300 Vo Nguyen Giap St.</li>
-      </ul>
-      </div>
-      <div class="stop-group">
-      <div class="stop-title">🏡 Hoi An City Center Stops:</div>
-      <ul class="stop-list">
-      <li>Barri Ann Travel office – 30/2 Tran Hung Dao St.</li>
-      <li>Agribank ATM – 255 Cua Dai St.</li>
-      <li>Silk Village The Tourist – 28 Nguyen Tat Thanh St.</li>
-      <li>Hoi An iVy Hotel – 01 Dao Duy Tu St.</li>
-      </ul>
-      </div>
-      <div class="stop-group">
-      <div class="stop-title">🏖️ Hoi An Beach Area Stops:</div>
-      <ul class="stop-list">
-      <li>Dahan Spa – 130 Lac Long Quan St.</li>
-      <li>Hoi An Beach Resort – 01 Cua Dai St.</li>
-      </ul>
-      </div>
   - id: private-car
     title: Private car to Da Nang
     price: 320K VND
